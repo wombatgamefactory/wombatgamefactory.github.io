@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panda's Parlour - Wombat Game Factory</title>
+  <meta name="description" content="Panda's Parlour - a card game in development by Dean Morris / Wombat Game Factory.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Panda's Parlour - a card game from Dean Morris">
+  <meta property="og:description" content="A trick-taking card game with one extra player, a panda who plays into every trick by a fixed rule you can read in advance. Beat him and take his card. Currently in development.">
+  <meta property="og:image" content="https://www.wombatgamefactory.com/images/pandas_parlour_logo_graph.jpg">
+  <meta property="og:url" content="https://www.wombatgamefactory.com/games/pandas-parlour.html">
+  <meta property="og:type" content="website">
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Panda's Parlour - a card game from Dean Morris">
+  <meta name="twitter:description" content="A trick-taking card game with one extra player, a panda who plays into every trick by a fixed rule you can read in advance. Beat him and take his card. Currently in development.">
+  <meta name="twitter:image" content="https://www.wombatgamefactory.com/images/pandas_parlour_logo_graph.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <link rel="stylesheet" href="../css/style.css">
+
+  <!-- GLightbox -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+
+  <!-- Start cookieyes banner -->
+  <script id="cookieyes" type="text/javascript"
+    src="https://cdn-cookieyes.com/client_data/b4b72588ac323168ef2bca929b5e5cd9/script.js"></script>
+  <!-- End cookieyes banner -->
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FNNQF917JJ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-FNNQF917JJ');
+  </script>
+  <script>function loadScript(a) { var b = document.getElementsByTagName("head")[0], c = document.createElement("script"); c.type = "text/javascript", c.src = "https://tracker.metricool.com/resources/be.js", c.onreadystatechange = a, c.onload = a, b.appendChild(c) } loadScript(function () { beTracker.t({ hash: "246df0746358adafd3745b08e93dc646" }) });</script>
+
+  <style>
+    .photos-grid-compact {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .photos-grid-compact .photo-cell {
+      aspect-ratio: 4/3;
+    }
+
+    .video-compact {
+      max-width: 460px;
+      margin: 0 0 1.5rem 0;
+    }
+
+    .video-compact .video-container {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+    }
+
+    .video-compact .video-container iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    @media (max-width: 768px) {
+      .photos-grid-compact {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .video-compact {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav class="site-nav">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="../index.html" class="nav-logo">Wombat <span>Game Factory</span></a>
+        <ul class="nav-links">
+          <li><a href="../index.html#games">Games</a></li>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="breadcrumb-bar">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="../index.html">Home</a>
+        <span class="breadcrumb-sep">›</span>
+        <a href="../card-games.html#general-trick-takers">Card Games</a>
+        <span class="breadcrumb-sep">›</span>
+        <span class="breadcrumb-current">Panda's Parlour</span>
+      </div>
+    </div>
+  </div>
+
+  <section class="game-hero">
+    <div class="container">
+      <div class="game-hero-inner">
+
+        <!-- Left column: logo + publisher resources -->
+        <div class="game-logo-column">
+          <div class="game-logo-box">
+            <img src="../images/pandas_parlour_logo_main.jpg" alt="Panda's Parlour logo">
+          </div>
+
+          <div class="publisher-quick-links">
+            <h4>Publisher Resources</h4>
+            <a href="https://www.wombatgamefactory.com/pandas-parlour-game/" class="quick-link quick-link-primary"
+              target="_blank" rel="noopener">
+              <span class="quick-link-icon"><svg class="icon-pad" viewBox="0 1 28 19" aria-hidden="true"><path d="M8 2.5h12c2.2 0 3.8 1.2 4.6 3.2c1 2.6 2 6.6 2.2 9.3c.15 2-1 3.5-2.7 3.5c-1.3 0-2.2-.8-2.9-2l-1.3-2.3c-.4-.7-1-1.2-1.9-1.2h-8c-.9 0-1.5.5-1.9 1.2l-1.3 2.3c-.7 1.2-1.6 2-2.9 2c-1.7 0-2.85-1.5-2.7-3.5c.2-2.7 1.2-6.7 2.2-9.3C4.2 3.7 5.8 2.5 8 2.5zM7.55 5.3h1.5v1.25h1.25v1.5H9.05v1.25h-1.5V8.05H6.3v-1.5h1.25zM18.85 5.55a0.85 0.85 0 1 0 1.7 0a0.85 0.85 0 1 0 -1.7 0zM18.85 9.05a0.85 0.85 0 1 0 1.7 0a0.85 0.85 0 1 0 -1.7 0zM17.1 7.3a0.85 0.85 0 1 0 1.7 0a0.85 0.85 0 1 0 -1.7 0zM20.6 7.3a0.85 0.85 0 1 0 1.7 0a0.85 0.85 0 1 0 -1.7 0zM9.95 10.4a1.25 1.25 0 1 0 2.5 0a1.25 1.25 0 1 0 -2.5 0zM15.55 10.4a1.25 1.25 0 1 0 2.5 0a1.25 1.25 0 1 0 -2.5 0z" /></svg></span>
+              <span class="quick-link-label">Play Online in Your Browser</span>
+              <span class="quick-link-arrow">→</span>
+            </a>
+            <a href="../files/pandas-parlour-sell-sheet.pdf" class="quick-link" target="_blank" rel="noopener">
+              <span class="quick-link-icon">📄</span>
+              <span class="quick-link-label">Sell Sheet</span>
+              <span class="quick-link-arrow">↓</span>
+            </a>
+            <a href="../files/pandas-parlour-rulebook.pdf" class="quick-link" target="_blank" rel="noopener">
+              <span class="quick-link-icon">📖</span>
+              <span class="quick-link-label">Rulebook</span>
+              <span class="quick-link-arrow">↓</span>
+            </a>
+            <a href="#signup" class="quick-link">
+              <span class="quick-link-icon">🔔</span>
+              <span class="quick-link-label">Subscribe</span>
+              <span class="quick-link-arrow">↓</span>
+            </a>
+            <a href="../index.html#contact" class="quick-link">
+              <span class="quick-link-icon">✉️</span>
+              <span class="quick-link-label">Request a Demo</span>
+              <span class="quick-link-arrow">→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right column: game info -->
+        <div class="game-info">
+          <div class="game-info-header">
+            <h1 class="game-page-title">Panda's Parlour</h1>
+            <span class="badge badge-development">In Development</span>
+          </div>
+          <p class="game-tagline">Everyone's first win decides something.</p>
+
+          <div class="game-stats-bar">
+            <div class="game-stat">
+              <span class="game-stat-label">Players</span>
+              <span class="game-stat-value">2–4</span>
+            </div>
+            <div class="game-stat">
+              <span class="game-stat-label">Play Time</span>
+              <span class="game-stat-value">20 Min</span>
+            </div>
+            <div class="game-stat">
+              <span class="game-stat-label">Age</span>
+              <span class="game-stat-value">8+</span>
+            </div>
+            <div class="game-stat">
+              <span class="game-stat-label">Cards</span>
+              <span class="game-stat-value">49</span>
+            </div>
+            <div class="game-stat">
+              <span class="game-stat-label">Status</span>
+              <span class="game-stat-value">In Development</span>
+            </div>
+          </div>
+
+          <!-- ── Photos (above description) ── -->
+          <div class="photos-grid-compact">
+            <div class="photo-cell">
+              <a href="../images/pandas_parlour_game_01.jpg" class="glightbox" data-gallery="pandas-parlour-gallery"
+                data-description="Four suits, Teapots, Umbrellas, Watches and Pens, each numbered 1 to 12.">
+                <img src="../images/pandas_parlour_game_01.jpg" alt="The four suits of Panda&#x27;s Parlour laid out in four rows, Teapots in blue, Umbrellas in red, Watches in gold and Pens in green, each numbered 1 to 12.">
+              </a>
+            </div>
+            <div class="photo-cell">
+              <a href="../images/pandas_parlour_game_02.jpg" class="glightbox" data-gallery="pandas-parlour-gallery"
+                data-description="Setup: four cards face up make the counter, the rest is the panda&#x27;s face-down stock, and the Trump card waits beside them.">
+                <img src="../images/pandas_parlour_game_02.jpg" alt="The setup of a four-player round with 10 cards each: a counter of four face-up cards (Pen 11, Teapot 5, Pen 7, Pen 8), a stack of four face-down stock cards, and the empty Trump card showing the panda.">
+              </a>
+            </div>
+            <div class="photo-cell">
+              <a href="../images/pandas_parlour_game_03.jpg" class="glightbox" data-gallery="pandas-parlour-gallery"
+                data-description="The panda plays his highest Pen and wins. His first win goes on the Trump card, so Pens are trumps.">
+                <img src="../images/pandas_parlour_game_03.jpg" alt="A trick in five cards, all Pens: Loretta leads the Pen 6, the panda plays the Pen 11, then Jean plays the Pen 1, Alan the Pen 3 and Charles the Pen 4. Below, the Pen 11 lies on the Trump card.">
+              </a>
+            </div>
+            <div class="photo-cell">
+              <a href="../images/pandas_parlour_game_04.jpg" class="glightbox" data-gallery="pandas-parlour-gallery"
+                data-description="Charles beats the panda&#x27;s Watch 5 with his Watch 11. It is his first win, so Watches are his suit, and he takes the Watch 5 as a curio.">
+                <img src="../images/pandas_parlour_game_04.jpg" alt="A trick in five Watches: Loretta leads the Watch 8, the panda plays the Watch 5, Jean plays the Watch 10, Alan the Watch 1 and Charles the Watch 11, which wins. Below, Charles&#x27;s Watch 11 stays face up as his suit beside the Watch 5, his curio.">
+              </a>
+            </div>
+            <div class="photo-cell">
+              <a href="../images/pandas_parlour_game_05.jpg" class="glightbox" data-gallery="pandas-parlour-gallery"
+                data-description="Each card of your suit you kept scores 1 and each curio scores 2. Charles scores 8 and Jean 4: both came in for Watches, so they share a suit.">
+                <img src="../images/pandas_parlour_game_05.jpg" alt="The final count of the round for four players: Charles kept Watches 8, 10, 1, 11, 9 and 7 plus the Watch 5 as a curio, for 8 points; Loretta kept Umbrellas 7, 8 and 4 plus the Pen 8 and Pen 7 as curios, for 7; Jean kept Watches 12 and 4 plus the Watch 3 as a curio, for 4; Alan kept Teapots 7, 3 and 12 plus the Teapot 9 as a curio, for 5.">
+              </a>
+            </div>
+            <div class="photo-cell">
+              <a href="../images/pandas_parlour_game_06.jpg" class="glightbox" data-gallery="pandas-parlour-gallery"
+                data-description="The panda behind his counter on every card back, and the Trump card that waits for his first win.">
+                <img src="../images/pandas_parlour_game_06.jpg" alt="The card back, showing the panda in spectacles in his lamplit curiosity shop, beside the purple Trump card, which shows a cheering panda under a TRUMP banner.">
+              </a>
+            </div>
+          </div>
+
+          <!-- ── Description (below images) ── -->
+          <p class="game-description-full">
+            Panda&#x27;s Parlour is a trick-taking game with one extra player: the panda, who keeps a curiosity shop. You lead, follow suit and win tricks as usual, but he takes a hand in every trick too. He plays by a fixed rule from cards that are always face up: his highest card of the led suit, or his highest trump, or nothing at all, so you can see what he will play before you lead.
+          </p>
+          <p class="game-description-full">
+            Beat the panda and you take his card as a curio, worth 2 points. The first time he wins a trick, his winning card goes on the Trump card and its suit is trumps for the rest of the round. Your own first winning card does the same job for you: its suit is the one you came in for, and each card of it you keep scores 1 point. Cards of other suits go to the back room, and nothing is ever subtracted.
+          </p>
+          <p class="game-description-full">
+            Every trick is a small decision about the panda. Lead a low card into one of his higher ones and let him set trumps. Lead above his card and win it as a curio. Once trumps are set, lead a suit he lacks and watch him trump it. There are four suits: Teapots with the rabbit, Umbrellas with the fox, Watches with the tabby cat and Pens with the poodle.
+          </p>
+          <p class="game-description-full">
+            The game has 48 suit cards numbered 1 to 12 and one Trump card. It takes two to four players about 20 minutes, ages 8 and up, with a pencil and paper for the scores. It is a playable prototype with a rule book.
+          </p>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Playtest Signup ── -->
+  <section id="signup" class="signup-section">
+    <div class="container">
+      <div class="signup-inner">
+        <h3>Stay in the Loop</h3>
+        <p>
+          Sign up to be notified when Panda&#x27;s Parlour is available for public playtesting
+          at conventions, or when it finds a publisher.
+        </p>
+        <form class="signup-form"
+          action="https://wombatgamefactory.us22.list-manage.com/subscribe/post?u=bc31d542d3f5435ad5c8b24b7&id=33f5681f5c"
+          method="post" target="_blank">
+          <!-- Bot trap - do not remove -->
+          <div style="position:absolute; left:-5000px;" aria-hidden="true">
+            <input type="text" name="b_bc31d542d3f5435ad5c8b24b7_33f5681f5c" tabindex="-1" value="">
+          </div>
+          <!-- TODO: Panda's Parlour Mailchimp f_id and tag (Dean supplies the embed) -->
+          <input type="email" name="EMAIL" placeholder="Your email address" required>
+          <button type="submit" class="btn btn-primary">Notify Me</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <a href="../index.html" class="footer-logo">Wombat <span>Game Factory</span></a>
+        <ul class="footer-links">
+          <li><a href="https://instagram.com/wombatgamefactory" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://youtube.com/@wombatgamefactory" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://boardgamegeek.com/boardgamedesigner/123443/dean-morris" target="_blank"
+              rel="noopener">BoardGameGeek</a></li>
+        </ul>
+        <div class="footer-copy">© 2026 Dean Morris / Wombat Game Factory</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Initialise GLightbox -->
+  <script>
+    const lightbox = GLightbox({
+      touchNavigation: true,
+      loop: true,
+      autoplayVideos: false
+    });
+  </script>
+
+</body>
+
+</html>
