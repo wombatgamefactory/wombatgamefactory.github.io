@@ -57,8 +57,8 @@
       aspect-ratio: 4/3;
     }
 
+    /* Video fills the info column, matching the photo grid width */
     .video-compact {
-      max-width: 460px;
       margin: 0 0 1.5rem 0;
     }
 
@@ -82,10 +82,6 @@
     @media (max-width: 768px) {
       .photos-grid-compact {
         grid-template-columns: repeat(2, 1fr);
-      }
-
-      .video-compact {
-        max-width: 100%;
       }
     }
   </style>
@@ -195,64 +191,77 @@
             </div>
           </div>
 
+          <!-- ── Video (above photos) ── -->
+          <div class="video-compact">
+            <div class="video-container">
+              <iframe src="https://www.youtube.com/embed/xx78jd5XuPg" title="Snowy River video"
+                frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen></iframe>
+            </div>
+          </div>
+
           <!-- ── Photos (above description) ── -->
           <div class="photos-grid-compact">
             <div class="photo-cell">
-              <a href="../images/snowy_river_game_01_v2.jpg" class="glightbox" data-gallery="snowy-river-gallery"
-                data-description="Five suits of horses, Escape, Climb, Descent, Home and Muster, each numbered 1 to 12 and each with its own symbol: the trophy, the stockwhip, the hat, the horseshoe and the saddle. Escape is trumps on the climb and Home on the descent. The Muster is only used with five players.">
-                <img src="../images/snowy_river_game_01_v2.jpg" alt="A fan of five cards, an orange Escape 12, green Climb 4, blue and cream Descent 6, dark blue Home 1 and purple Muster 9, labelled with their suits and icons.">
+              <a href="../images/snowy_river_game_01_v3.jpg" class="glightbox" data-gallery="snowy-river-gallery"
+                data-description="“There was movement at the station, for the word had passed around / That the colt from old Regret had got away.” Banjo Paterson, The Man from Snowy River, 1890.">
+                <img src="../images/snowy_river_game_01_v3.jpg" alt="A chestnut colt leaps the station fence at sunrise while two stockmen look on, drawn as a woodcut.">
               </a>
             </div>
             <div class="photo-cell">
-              <a href="../images/snowy_river_game_02_v2.jpg" class="glightbox" data-gallery="snowy-river-gallery"
-                data-description="The climb: six tricks, and the highest card wins. Whoever wins a trick takes the next Climb card in the row. Five are +1 and one is −1, and the row is shuffled every hand. Escape is trumps.">
-                <img src="../images/snowy_river_game_02_v2.jpg" alt="Six landscape Climb cards in a row, each marked Highest Wins: five orange cards worth plus 1 and, on trick 4, a red kangaroo card worth minus 1.">
+              <a href="../images/snowy_river_game_02_v3.jpg" class="glightbox" data-gallery="snowy-river-gallery"
+                data-description="Up the mountain, the highest card wins and Escape is trumps. Charles leads the Escape 12, wins the trick and takes the next Climb card in the row.">
+                <img src="../images/snowy_river_game_02_v3.jpg" alt="A four-player trick on the climb: Charles's Escape 12 beats three lower Escape cards, below a row of six Climb cards.">
               </a>
             </div>
             <div class="photo-cell">
-              <a href="../images/snowy_river_game_03_v2.jpg" class="glightbox" data-gallery="snowy-river-gallery"
-                data-description="A climb trick: Loretta leads the Climb 11, and Jean and Alan follow. Charles has no Climb cards, so he can play anything. His Escape 1 is the only trump, so even a 1 wins, and he takes the next Climb card.">
-                <img src="../images/snowy_river_game_03_v2.jpg" alt="Four cards in a row: Loretta's Climb 11 led, Charles's Escape 1 marked as the winner, Jean's Climb 7 and Alan's Climb 6, with the plus 1 Climb card Charles takes.">
+              <a href="../images/snowy_river_game_03_v3.jpg" class="glightbox" data-gallery="snowy-river-gallery"
+                data-description="At the summit even Clancy took a pull. The big horses stop here: over the top, the lowest card wins and Home is trumps.">
+                <img src="../images/snowy_river_game_03_v3.jpg" alt="Riders halt at a cliff edge as Clancy reins in a rearing horse, with blue ranges beyond.">
               </a>
             </div>
             <div class="photo-cell">
-              <a href="../images/snowy_river_game_04_v2.jpg" class="glightbox" data-gallery="snowy-river-gallery"
-                data-description="Over the top: six Brumby cards are dealt face up, one for each trick on the way down, so every trick has a known price. Brumbies to win, wombat holes to dodge, and sometimes the Colt, worth +4. Now the lowest card wins, and Home is trumps.">
-                <img src="../images/snowy_river_game_04_v2.jpg" alt="Six landscape Brumby cards in a row, each marked Lowest Wins: minus 1, plus 2, the Colt at plus 4, minus 2, minus 2 and plus 1.">
+              <a href="../images/snowy_river_game_04_v3.jpg" class="glightbox" data-gallery="snowy-river-gallery"
+                data-description="The mob laid out below: six Brumby cards face up, one for each trick on the way down. Brumbies to win, wombat holes and flint stones to dodge, and the Colt, worth +4. Every trick has its price.">
+                <img src="../images/snowy_river_game_04_v3.jpg" alt="Six Brumby cards in a row on a timber table: plus 2, minus 2, plus 1, minus 1, the Colt at plus 4 and plus 2.">
               </a>
             </div>
             <div class="photo-cell">
-              <a href="../images/snowy_river_game_05_v2.jpg" class="glightbox" data-gallery="snowy-river-gallery"
-                data-description="A descent trick, for the Colt: Jean leads the Climb 2. Alan has no Climb cards and trumps with the Home 2. Charles trumps too, and his 1 is the lower, so the weedy pony brings home the Colt.">
-                <img src="../images/snowy_river_game_05_v2.jpg" alt="Four cards in a row: Jean's Climb 2 led, Alan's Home 2, Loretta's Climb 9 and Charles's Home 1 marked as the winner, with the Colt card worth plus 4.">
+              <a href="../images/snowy_river_game_05_v3.jpg" class="glightbox" data-gallery="snowy-river-gallery"
+                data-description="The weedy pony wins. Alan leads a Descent 3 for the Colt. Jean has no Descent cards left, so she trumps with the Home 1 and takes it.">
+                <img src="../images/snowy_river_game_05_v3.jpg" alt="Jean's Home 1 glows as the winner over the Descent 3, 5 and 8, with the Colt card worth plus 4 next in the row.">
               </a>
             </div>
             <div class="photo-cell">
-              <a href="../images/snowy_river_game_06_v2.jpg" class="glightbox" data-gallery="snowy-river-gallery"
-                data-description="The cards you take are your score. In this hand Charles took three Climb cards, the Colt and a wombat hole for 5, Jean scored 3, Loretta 1 and Alan −3.">
-                <img src="../images/snowy_river_game_06_v2.jpg" alt="Four rows showing the cards each player took and their score: Charles 5, Jean 3, Loretta 1 and Alan minus 3.">
+              <a href="../images/snowy_river_game_06_v3.jpg" class="glightbox" data-gallery="snowy-river-gallery"
+                data-description="Just cards: five suits of horses numbered 1 to 12 (the Muster is for five players), the Climb cards, the Brumby cards and the Colt.">
+                <img src="../images/snowy_river_game_06_v3.jpg" alt="The cards fanned out on a timber table: five suits of horses, a spread of Climb cards, the Colt and a card back.">
               </a>
             </div>
           </div>
 
-          <!-- ── Description (below images) ── -->
+          <!-- ── Description (below video and images) ── -->
           <p class="game-description-full">
-            Snowy River is a trick-taking game that turns upside down at the summit. It is based on Banjo Paterson's
-            poem The Man from Snowy River (public domain), and every hand follows the poem in order. A prize colt has
-            run off with the wild horses, and the mob is the prize.
+            “There was movement at the station, for the word had passed around / That the colt from old Regret had got
+            away.” Snowy River is a trick-taking card game from Banjo Paterson's poem The Man from Snowy River (1890,
+            public domain): a race up the mountain after the wild mob, and over the top.
           </p>
           <p class="game-description-full">
-            Up the mountain, the highest card wins each trick and Escape is trumps. Six Climb cards lie face up in a
-            row, and each trick takes the next one: five are worth +1, and nobody wants the −1. At the summit the wild
-            mob comes into view. Six Brumby cards are dealt face up, and everything turns over: now the lowest card
-            wins, and Home is trumps. Every trick on the way down has a known price. There are brumbies to win, wombat
-            holes to dodge, and sometimes the colt from old Regret, worth 4.
+            Up the mountain, the highest card wins and Escape is trumps. Win a trick and you take the next Climb card in
+            the row: five are worth +1, and nobody wants the −1. Then you reach the summit, where even Clancy took a
+            pull. The wild hop scrub grows thickly, the ground is full of wombat holes, and the man from Snowy River
+            lets the pony have his head.
           </p>
           <p class="game-description-full">
-            Every card has two lives. A 12 rules the climb and is useless on the way down, a 1 is the reverse, and the
-            middle cards win neither way. The card you play is the only choice you make: which horse to ride now, and
-            which to save. The cards you take are your score, and a card always goes to the winner of its trick, so
-            sometimes you will want somebody else to win.
+            So everything turns over: now the lowest card wins, and Home is trumps. The mob is laid out below, six
+            Brumby cards face up, so every trick on the way down has a known price. There are brumbies to win, wombat
+            holes and flint stones to dodge, and the colt from old Regret, worth 4. Play high to leave a wombat hole to
+            someone else, or save a small and weedy 1 for the moment the Colt comes up.
+          </p>
+          <p class="game-description-full">
+            Every card has two lives: big horses climb, little ones bring you home. The card you play is the only choice
+            you make, which horse to ride now and which to save. The cards you take are your score, and a card always
+            goes to the winner of its trick.
           </p>
           <p class="game-description-full">
             The game is 78 cards: 60 horse cards in five suits numbered 1 to 12 (Escape, Climb, Descent, Home and, for
