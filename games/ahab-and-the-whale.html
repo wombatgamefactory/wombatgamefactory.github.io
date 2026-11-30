@@ -57,8 +57,8 @@
       aspect-ratio: 4/3;
     }
 
+    /* Video fills the info column, matching the photo grid width */
     .video-compact {
-      max-width: 460px;
       margin: 0 0 1.5rem 0;
     }
 
@@ -82,10 +82,6 @@
     @media (max-width: 768px) {
       .photos-grid-compact {
         grid-template-columns: repeat(2, 1fr);
-      }
-
-      .video-compact {
-        max-width: 100%;
       }
     }
   </style>
@@ -190,6 +186,15 @@
             </div>
           </div>
 
+          <!-- ── Video (above photos) ── -->
+          <div class="video-compact">
+            <div class="video-container">
+              <iframe src="https://www.youtube.com/embed/ENaHla1N2e8" title="Ahab and the Whale video"
+                frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen></iframe>
+            </div>
+          </div>
+
           <!-- ── Photos (above description) ── -->
           <div class="photos-grid-compact">
             <div class="photo-cell">
@@ -227,15 +232,6 @@
                 data-description="Caught or free: Ahab's harpoon, or open sea">
                 <img src="../images/ahab_and_the_whale_game_06.jpg" alt="Ahab with harpoon and the white whale">
               </a>
-            </div>
-          </div>
-
-          <!-- ── Video (above description) ── -->
-          <div class="video-compact">
-            <div class="video-container">
-              <iframe src="https://www.youtube.com/embed/ENaHla1N2e8" title="Ahab and the Whale video"
-                frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowfullscreen></iframe>
             </div>
           </div>
 
