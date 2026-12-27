@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shadow Omens - Wombat Game Factory</title>
+  <meta name="description" content="Shadow Omens - a card game in development by Dean Morris / Wombat Game Factory.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Shadow Omens - a card game from Dean Morris">
+  <meta property="og:description" content="A two-player card game with a deck that looks like tarot. Everything that scores is drawn into the pictures, and the Shadow Scribe is watching. Currently in development.">
+  <meta property="og:image" content="https://www.wombatgamefactory.com/images/shadow_omens_logo_graph.jpg">
+  <meta property="og:url" content="https://www.wombatgamefactory.com/games/shadow-omens.html">
+  <meta property="og:type" content="website">
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Shadow Omens - a card game from Dean Morris">
+  <meta name="twitter:description" content="A two-player card game with a deck that looks like tarot. Everything that scores is drawn into the pictures, and the Shadow Scribe is watching. Currently in development.">
+  <meta name="twitter:image" content="https://www.wombatgamefactory.com/images/shadow_omens_logo_graph.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <link rel="stylesheet" href="../css/style.css">
+
+  <!-- GLightbox -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+
+  <!-- Start cookieyes banner -->
+  <script id="cookieyes" type="text/javascript"
+    src="https://cdn-cookieyes.com/client_data/b4b72588ac323168ef2bca929b5e5cd9/script.js"></script>
+  <!-- End cookieyes banner -->
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FNNQF917JJ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-FNNQF917JJ');
+  </script>
+  <script>function loadScript(a) { var b = document.getElementsByTagName("head")[0], c = document.createElement("script"); c.type = "text/javascript", c.src = "https://tracker.metricool.com/resources/be.js", c.onreadystatechange = a, c.onload = a, b.appendChild(c) } loadScript(function () { beTracker.t({ hash: "246df0746358adafd3745b08e93dc646" }) });</script>
+
+  <style>
+    .photos-grid-compact {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .photos-grid-compact .photo-cell {
+      aspect-ratio: 4/3;
+    }
+
+    .video-compact {
+      max-width: 460px;
+      margin: 0 0 1.5rem 0;
+    }
+
+    .video-compact .video-container {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+    }
+
+    .video-compact .video-container iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    @media (max-width: 768px) {
+      .photos-grid-compact {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .video-compact {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav class="site-nav">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="../index.html" class="nav-logo">Wombat <span>Game Factory</span></a>
+        <ul class="nav-links">
+          <li><a href="../index.html#games">Games</a></li>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="breadcrumb-bar">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="../index.html">Home</a>
+        <span class="breadcrumb-sep">›</span>
+        <a href="../card-games.html#family-games">Card Games</a>
+        <span class="breadcrumb-sep">›</span>
+        <span class="breadcrumb-current">Shadow Omens</span>
+      </div>
+    </div>
+  </div>
+
+  <section class="game-hero">
+    <div class="container">
+      <div class="game-hero-inner">
+
+        <!-- Left column: logo + publisher resources -->
+        <div class="game-logo-column">
+          <div class="game-logo-box">
+            <img src="../images/shadow_omens_logo_main.jpg" alt="Shadow Omens logo">
+          </div>
+
+          <div class="publisher-quick-links">
+            <h4>Publisher Resources</h4>
+            <!-- TODO: rule book (../files/shadow-omens-rulebook.pdf) and sell sheet links once they are ready -->
+            <a href="#signup" class="quick-link">
+              <span class="quick-link-icon">🔔</span>
+              <span class="quick-link-label">Subscribe</span>
+              <span class="quick-link-arrow">↓</span>
+            </a>
+            <a href="../index.html#contact" class="quick-link">
+              <span class="quick-link-icon">✉️</span>
+              <span class="quick-link-label">Contact the Designer</span>
+              <span class="quick-link-arrow">→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right column: game info -->
+        <div class="game-info">
+          <div class="game-info-header">
+            <h1 class="game-page-title">Shadow Omens</h1>
+            <span class="badge badge-development">In Development</span>
+          </div>
+          <p class="game-tagline">Read the stars. Leave before the last page.</p>
+
+          <div class="game-stats-bar">
+            <div class="game-stat">
+              <span class="game-stat-label">Players</span>
+              <span class="game-stat-value">2</span>
+            </div>
+            <div class="game-stat">
+              <span class="game-stat-label">Play Time</span>
+              <span class="game-stat-value">25 Min</span>
+            </div>
+            <div class="game-stat">
+              <span class="game-stat-label">Age</span>
+              <span class="game-stat-value">10+</span>
+            </div>
+            <div class="game-stat">
+              <span class="game-stat-label">Cards</span>
+              <span class="game-stat-value">59</span>
+            </div>
+            <div class="game-stat">
+              <span class="game-stat-label">Status</span>
+              <span class="game-stat-value">In Development</span>
+            </div>
+          </div>
+
+          <!-- ── Photos (above description) ── -->
+          <div class="photos-grid-compact">
+            <div class="photo-cell">
+              <a href="../images/shadow_omens_game_01_v1.jpg" class="glightbox" data-gallery="shadow-omens-gallery"
+                data-description="Everything you need is drawn into the picture. The star sign is for taking cards. The season, the object and the omen are for points. This is the Lion, in autumn, with a key and a hare.">
+                <img src="../images/shadow_omens_game_01_v1.jpg" alt="The Uninvited Guest card, a lion in a red coat springing from a sofa in an autumn garden, with labels pointing to the lion (star sign), the autumn leaves (season), a silver key (object) and a gold hare woven into a cloth (omen).">
+              </a>
+            </div>
+            <div class="photo-cell">
+              <a href="../images/shadow_omens_game_02_v1.jpg" class="glightbox" data-gallery="shadow-omens-gallery"
+                data-description="Play a card. If its star sign is on the table, take both cards. If it isn't, your card stays there. Your rival plays a Lion, so they take the Lion from the table.">
+                <img src="../images/shadow_omens_game_02_v1.jpg" alt="Five different star sign cards face up in a row, a ram, a bull, a lion, a pair of twins and a crab. The lion glows, and an arrow points to it from a face-down card leaving a rival's hand.">
+              </a>
+            </div>
+            <div class="photo-cell">
+              <a href="../images/shadow_omens_game_03_v1.jpg" class="glightbox" data-gallery="shadow-omens-gallery"
+                data-description="Two Southern Crosses score 1 point. Find the third and they score 5. The four omens are the Comet, the Southern Cross, the Hare and the Raven, with three of each in the deck.">
+                <img src="../images/shadow_omens_game_03_v1.jpg" alt="The Wrong Turning and The Sign in the Sky cards side by side, with the Southern Cross ringed in both night skies, a plus 1 badge between them and a label reading One more to find, all three score 5.">
+              </a>
+            </div>
+            <div class="photo-cell">
+              <a href="../images/shadow_omens_game_04_v1.jpg" class="glightbox" data-gallery="shadow-omens-gallery"
+                data-description="The Comet and the Southern Cross are in the sky. Hares and ravens are part of something else: woven into a cloth, or carved on a shield.">
+                <img src="../images/shadow_omens_game_04_v1.jpg" alt="The Uninvited Guest and The Fallen Comrade cards, each with a round close-up: a gold hare woven into a red cloth, and a raven carved on a bronze shield.">
+              </a>
+            </div>
+            <div class="photo-cell">
+              <a href="../images/shadow_omens_game_05_v1.jpg" class="glightbox" data-gallery="shadow-omens-gallery"
+                data-description="The Shadow Scribe is hidden on every zodiac card, and never in the same way twice. Finding him scores nothing. He's only watching.">
+                <img src="../images/shadow_omens_game_05_v1.jpg" alt="The Shadow Scribe card, a masked figure in a wide black hat with a feather quill and a book, between two cards with round close-ups of him peeping over a wall and round a hedge.">
+              </a>
+            </div>
+            <div class="photo-cell">
+              <a href="../images/shadow_omens_game_06_v1.jpg" class="glightbox" data-gallery="shadow-omens-gallery"
+                data-description="Two Scribes have appeared. When the third is drawn, the hand ends at once. Quit now and you keep your points. Play on and you could take more, or score nothing.">
+                <img src="../images/shadow_omens_game_06_v1.jpg" alt="A deck of cards labelled The third is still in here, beside two glowing Shadow Scribe cards, above two choices: Quit and keep your points, or Play on and risk scoring nothing.">
+              </a>
+            </div>
+          </div>
+
+          <!-- ── Description (below images) ── -->
+          <p class="game-description-full">
+            Every night the stars tell a story, and the Shadow Scribe writes it down. You are reading over
+            his shoulder. Shadow Omens is a card game for two, with a deck that looks like tarot: 48
+            pictures, each with its own title and its own moment. A lion springs up at an open gate. A
+            bull is lost in his own maze.
+          </p>
+          <p class="game-description-full">
+            On your turn, play a card. If its star sign is already on the table, take both cards. If not,
+            yours stays there for your rival to take. Star signs are only for taking cards, and they never
+            score. What scores is everything else in the picture: the season, the object (a lantern,
+            skull, key or hourglass) and the omens. Two cards of the same sign never share any of these,
+            so every pair you take pulls you two ways.
+          </p>
+          <p class="game-description-full">
+            Twelve of the cards have an omen: a Comet or a Southern Cross in the sky, or a Hare or a Raven
+            hidden in the scene. The Scribe is hidden on every zodiac card too, but finding him scores
+            nothing.
+          </p>
+          <p class="game-description-full">
+            He also has three cards of his own, shuffled into the bottom half of the deck. When the third
+            appears he closes his book, the hand ends, and anyone still playing scores nothing. You can
+            quit at the start of any of your turns and keep your points, but then your rival plays on
+            alone, and knows the score to beat. The most points after four hands wins.
+          </p>
+          <p class="game-description-full">
+            The game has 59 cards: 48 zodiac cards, 3 Scribes, 6 Clear Sky cards and 2 player aids. The
+            zodiac cards are tarot size. It is for two players, aged ten and up, and takes about 25
+            minutes. It is in development, and the rest of the pictures are still being made.
+          </p>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Playtest Signup ── -->
+  <section id="signup" class="signup-section">
+    <div class="container">
+      <div class="signup-inner">
+        <h3>Stay in the Loop</h3>
+        <p>
+          Sign up to be notified when Shadow Omens is available for public playtesting
+          at conventions, or when it finds a publisher.
+        </p>
+        <form class="signup-form"
+          action="https://wombatgamefactory.us22.list-manage.com/subscribe/post?u=bc31d542d3f5435ad5c8b24b7&id=33f5681f5c"
+          method="post" target="_blank">
+          <!-- Bot trap - do not remove -->
+          <div style="position:absolute; left:-5000px;" aria-hidden="true">
+            <input type="text" name="b_bc31d542d3f5435ad5c8b24b7_33f5681f5c" tabindex="-1" value="">
+          </div>
+          <!-- TODO: Shadow Omens Mailchimp tag, and its f_id in the form action. Sign-ups arrive untagged until then -->
+          <input type="email" name="EMAIL" placeholder="Your email address" required>
+          <button type="submit" class="btn btn-primary">Notify Me</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <a href="../index.html" class="footer-logo">Wombat <span>Game Factory</span></a>
+        <ul class="footer-links">
+          <li><a href="https://instagram.com/wombatgamefactory" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://youtube.com/@wombatgamefactory" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://boardgamegeek.com/boardgamedesigner/123443/dean-morris" target="_blank"
+              rel="noopener">BoardGameGeek</a></li>
+        </ul>
+        <div class="footer-copy">© 2026 Dean Morris / Wombat Game Factory</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Initialise GLightbox -->
+  <script>
+    const lightbox = GLightbox({
+      touchNavigation: true,
+      loop: true,
+      autoplayVideos: false
+    });
+  </script>
+
+</body>
+
+</html>
