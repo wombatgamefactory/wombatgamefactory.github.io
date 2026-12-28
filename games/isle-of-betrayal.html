@@ -58,7 +58,6 @@
     }
 
     .video-compact {
-      max-width: 460px;
       margin: 0 0 1.5rem 0;
     }
 
@@ -82,10 +81,6 @@
     @media (max-width: 768px) {
       .photos-grid-compact {
         grid-template-columns: repeat(2, 1fr);
-      }
-
-      .video-compact {
-        max-width: 100%;
       }
     }
   </style>
@@ -181,6 +176,15 @@
             <div class="game-stat">
               <span class="game-stat-label">Status</span>
               <span class="game-stat-value">In Development</span>
+            </div>
+          </div>
+
+          <!-- ── Video (above photos) ── -->
+          <div class="video-compact">
+            <div class="video-container">
+              <iframe src="https://www.youtube.com/embed/mplyTljN0J0" title="Isle of Betrayal video"
+                frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen></iframe>
             </div>
           </div>
 
