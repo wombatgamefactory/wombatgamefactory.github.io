@@ -30,12 +30,6 @@
 
   <link rel="stylesheet" href="../css/style.css">
 
-  <!-- Eject Four fonts: League Spartan (headings), Archivo (body). Both SIL Open Font Licence. -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet"
-    href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..700&family=League+Spartan:wght@600..800&display=swap">
-
   <!-- GLightbox -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
   <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
@@ -55,577 +49,40 @@
   <script>function loadScript(a) { var b = document.getElementsByTagName("head")[0], c = document.createElement("script"); c.type = "text/javascript", c.src = "https://tracker.metricool.com/resources/be.js", c.onreadystatechange = a, c.onload = a, b.appendChild(c) } loadScript(function () { beTracker.t({ hash: "246df0746358adafd3745b08e93dc646" }) });</script>
 
   <style>
-    /* ------------------------------------------------------------------
-       Eject Four page. The Eject Four look (black lines, solid blocks) sits
-       inside the site's own nav, breadcrumb, sign-up strip and footer.
-       Everything is scoped to .ef so no other page is touched.
-       Tokens are the Eject Four brand tokens (brand/final-v3/tokens.css).
-       ------------------------------------------------------------------ */
-    .ef {
-      --ef-red: #EA262E;
-      /* white heading text only */
-      --ef-blue: #2478E6;
-      /* white heading text only */
-      --ef-yellow: #FFC400;
-      /* black text only */
-      --ef-black: #0A0A0A;
-      --ef-white: #FFFFFF;
-      --ef-grey: #E3E4E6;
-      --ef-backdrop: #B4B7BB;
-      --ef-font-head: "League Spartan", "Arial Black", Arial, sans-serif;
-      --ef-font-body: "Archivo", Arial, sans-serif;
-      --ef-title: clamp(40px, 7vw, 92px);
-      --ef-h2: 32px;
-      --ef-h3: 22px;
-      --ef-body: 18px;
-      --ef-note: 16px;
-      --ef-line-frame: 12px;
-      --ef-line-inner: 8px;
-      --ef-space: 28px;
-
-      background: var(--ef-white);
-      color: var(--ef-black);
-      font-family: var(--ef-font-body);
-      font-weight: 450;
-      font-size: var(--ef-body);
-      line-height: 1.4;
-      padding: 28px 0 56px;
+    /* Compact 3-column photo grid for inline placement */
+    .photos-grid-compact {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.5rem;
+      margin-bottom: 1.5rem;
     }
-
-    @media (max-width: 600px) {
-      .ef {
-        --ef-h2: 26px;
-        --ef-h3: 20px;
-        --ef-body: 17px;
-        --ef-line-frame: 8px;
-        --ef-line-inner: 6px;
-        --ef-space: 18px;
-        padding: 18px 0 40px;
-      }
+    .photos-grid-compact .photo-cell {
+      aspect-ratio: 4/3;
     }
-
-    .ef h1,
-    .ef h2,
-    .ef h3,
-    .ef h4 {
-      font-family: var(--ef-font-head);
-      text-transform: none;
-      letter-spacing: 0;
-      color: inherit;
-      line-height: 1.12;
-      font-weight: 700;
+    /* Compact video at reduced width */
+    .video-compact {
+      max-width: 460px;
+      margin: 0 0 1.5rem 0;
     }
-
-    .ef h1 {
-      font-size: clamp(32px, 4.6vw, 62px);
-      font-weight: 800;
-      line-height: 1.05;
-    }
-
-    .ef .ef-line {
-      display: block;
-    }
-
-    .ef .ef-sr {
-      position: absolute;
-      width: 1px;
-      height: 1px;
-      margin: -1px;
-      padding: 0;
+    .video-compact .video-container {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
       overflow: hidden;
-      clip: rect(0, 0, 0, 0);
-      white-space: nowrap;
-      border: 0;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
     }
-
-    .ef h2 {
-      font-size: var(--ef-h2);
-      margin-bottom: 14px;
+    .video-compact .video-container iframe {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
     }
-
-    .ef h3 {
-      font-size: var(--ef-h3);
-      font-weight: 700;
-      margin-bottom: 6px;
-    }
-
-    .ef p {
-      margin: 0 0 14px;
-    }
-
-    .ef p:last-child {
-      margin-bottom: 0;
-    }
-
-    .ef a {
-      color: inherit;
-      text-decoration: underline;
-      text-underline-offset: 3px;
-      text-decoration-thickness: 2px;
-    }
-
-    .ef a:hover {
-      color: inherit;
-      text-decoration-thickness: 4px;
-    }
-
-    .ef img {
-      display: block;
-      width: 100%;
-      height: auto;
-    }
-
-    .ef figure {
-      margin: 0;
-    }
-
-    /* ---- The panel: one black-lined frame, everything sits in its cells ---- */
-    .ef-wrap {
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 0 2rem;
-    }
-
-    @media (max-width: 600px) {
-      .ef-wrap {
-        padding: 0 12px;
+    @media (max-width: 768px) {
+      .photos-grid-compact {
+        grid-template-columns: repeat(2, 1fr);
       }
-    }
-
-    .ef-frame {
-      background: var(--ef-black);
-      border: var(--ef-line-frame) solid var(--ef-black);
-      display: grid;
-      gap: var(--ef-line-inner);
-    }
-
-    .ef-frame.ef-top {
-      border-bottom: 0;
-      grid-template-columns: 1fr 1fr;
-      margin-bottom: 0;
-    }
-
-    .ef-frame.ef-body {
-      border-top: 0;
-    }
-
-    .ef-row {
-      display: grid;
-      gap: var(--ef-line-inner);
-      background: var(--ef-black);
-    }
-
-    .ef-cell {
-      background: var(--ef-white);
-      padding: var(--ef-space);
-      min-width: 0;
-    }
-
-    .ef-cell.ef-grey {
-      background: var(--ef-grey);
-    }
-
-    .ef-cell.ef-flush {
-      padding: 0;
-    }
-
-    .ef-cell.ef-red,
-    .ef-cell.ef-blue {
-      color: var(--ef-white);
-      font-family: var(--ef-font-head);
-      font-weight: 700;
-    }
-
-    .ef-cell.ef-red {
-      background: var(--ef-red);
-    }
-
-    .ef-cell.ef-blue {
-      background: var(--ef-blue);
-    }
-
-    .ef-cell.ef-yellow {
-      background: var(--ef-yellow);
-      color: var(--ef-black);
-      font-family: var(--ef-font-head);
-      font-weight: 700;
-    }
-
-    /* header: logo and the stats line in blue */
-    .ef-header {
-      display: flex;
-      align-items: center;
-      padding: 18px var(--ef-space);
-      min-height: 96px;
-    }
-
-    .ef-header img {
-      width: 100%;
-      max-width: 360px;
-    }
-
-    .ef-stats {
-      display: flex;
-      align-items: center;
-      font-size: 22px;
-      line-height: 1.2;
-      padding: 18px var(--ef-space);
-    }
-
-    .ef-stats p {
-      margin: 0;
-    }
-
-    .ef-stats span {
-      white-space: nowrap;
-    }
-
-    /* title row: the red bar comes in from the left edge, the blue block goes out past the right edge */
-    .ef-titlerow {
-      display: grid;
-      grid-template-columns: 62% minmax(0, 1fr) clamp(36px, 8.8vw, 126px);
-      border-top: var(--ef-line-frame) solid var(--ef-black);
-      border-bottom: var(--ef-line-frame) solid var(--ef-black);
-      background: var(--ef-white);
-      min-height: 160px;
-    }
-
-    .ef-title {
-      background: var(--ef-red);
-      color: var(--ef-white);
-      display: flex;
-      align-items: center;
-      padding: 24px 24px 24px max(24px, calc((100vw - 1200px) / 2 + 2rem + var(--ef-line-frame) + var(--ef-space)));
-    }
-
-    .ef-title h1 {
-      margin: 0;
-    }
-
-    .ef-channel {
-      background: var(--ef-white);
-      display: flex;
-      align-items: center;
-      padding: 24px var(--ef-space);
-    }
-
-    .ef-channel p {
-      margin: 0;
-      font-family: var(--ef-font-head);
-      font-weight: 700;
-      font-size: clamp(22px, 2.3vw, 32px);
-      line-height: 1.12;
-    }
-
-    .ef-pushed {
-      background: var(--ef-blue);
-    }
-
-    @media (max-width: 800px) {
-      .ef-cell.ef-blue.ef-stats {
-        background: var(--ef-white);
-        color: var(--ef-black);
-      }
-
-      .ef-frame.ef-top {
-        grid-template-columns: 1fr;
-      }
-
-      .ef-titlerow {
-        grid-template-columns: minmax(0, 1fr) 36px;
-        min-height: 0;
-      }
-
-      .ef-title {
-        padding: 22px 18px 22px 12px;
-      }
-
-      .ef-channel {
-        display: none;
-      }
-
-      .ef-pushed {
-        grid-column: 2;
-        grid-row: 1;
-      }
-    }
-
-    /* hero row */
-    .ef-hero {
-      grid-template-columns: 1.1fr 1fr;
-    }
-
-    .ef-hero-side {
-      display: grid;
-      gap: var(--ef-line-inner);
-      grid-template-rows: 1fr auto;
-      background: var(--ef-black);
-      min-width: 0;
-    }
-
-    .ef-lede {
-      font-size: 20px;
-    }
-
-    .ef-lede p {
-      margin-bottom: 12px;
-    }
-
-    .ef-links {
-      display: grid;
-      gap: 12px;
-      margin-top: 22px;
-    }
-
-    .ef-btn,
-    .ef .ef-btn {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      padding: 14px 18px;
-      border: var(--ef-line-inner) solid var(--ef-black);
-      background: var(--ef-white);
-      color: var(--ef-black);
-      font-family: var(--ef-font-head);
-      font-weight: 700;
-      font-size: 20px;
-      line-height: 1.1;
-      text-decoration: none;
-    }
-
-    .ef .ef-btn:hover {
-      background: var(--ef-grey);
-      text-decoration: none;
-    }
-
-    .ef .ef-btn.ef-btn-play {
-      background: var(--ef-black);
-      color: var(--ef-white);
-    }
-
-    .ef .ef-btn.ef-btn-play:hover {
-      background: var(--ef-black);
-      color: var(--ef-white);
-      text-decoration: underline;
-      text-underline-offset: 4px;
-    }
-
-    .ef-btn svg {
-      width: 30px;
-      height: 22px;
-      flex: none;
-      fill: currentColor;
-    }
-
-    .ef-btn .ef-btn-arrow {
-      margin-left: auto;
-    }
-
-    .ef-yellow-text {
-      font-size: clamp(24px, 2.4vw, 32px);
-      line-height: 1.12;
-      margin: 0;
-    }
-
-    /* four reds in a row */
-    .ef-facts {
-      grid-template-columns: repeat(4, 1fr);
-    }
-
-    .ef-facts .ef-cell {
-      display: flex;
-      align-items: center;
-      min-height: 150px;
-      font-size: clamp(22px, 2.3vw, 30px);
-      line-height: 1.1;
-    }
-
-    .ef-two {
-      grid-template-columns: 1fr 1.4fr;
-    }
-
-    .ef-two.ef-two-even {
-      grid-template-columns: 1fr 1fr;
-    }
-
-    .ef-two.ef-two-pic-first {
-      grid-template-columns: 1.3fr 1fr;
-    }
-
-    .ef-win {
-      grid-template-columns: 1fr 1fr 1fr;
-    }
-
-    .ef-fig {
-      display: flex;
-      flex-direction: column;
-    }
-
-    .ef-fig figcaption {
-      margin-top: auto;
-      background: var(--ef-white);
-      padding: 12px 14px 14px;
-      font-size: var(--ef-note);
-      line-height: 1.3;
-    }
-
-    .ef-fig figcaption strong {
-      display: block;
-      font-family: var(--ef-font-head);
-      font-size: 20px;
-      font-weight: 700;
-    }
-
-    .ef .ef-gap {
-      margin-top: 26px;
-    }
-
-    .ef-note {
-      font-size: var(--ef-note);
-    }
-
-    .ef-list {
-      list-style: none;
-      margin: 0 0 14px;
-      padding: 0;
-    }
-
-    .ef-list li {
-      margin: 0 0 10px;
-      padding-left: 0;
-    }
-
-    .ef-list li strong {
-      font-family: var(--ef-font-head);
-      font-weight: 700;
-      font-size: 1.1em;
-    }
-
-    /* the push in five frames */
-    .ef-push {
-      grid-template-columns: repeat(5, 1fr);
-    }
-
-    .ef-push figure {
-      background: var(--ef-white);
-      display: flex;
-      flex-direction: column;
-    }
-
-    .ef-push figcaption,
-    .ef-pair figcaption {
-      padding: 12px 14px 14px;
-      font-size: var(--ef-note);
-      line-height: 1.3;
-    }
-
-    .ef-push figcaption strong,
-    .ef-pair figcaption strong {
-      display: block;
-      font-family: var(--ef-font-head);
-      font-size: 20px;
-      font-weight: 700;
-      margin-bottom: 2px;
-    }
-
-    .ef-pair {
-      grid-template-columns: 1fr 1fr;
-    }
-
-    .ef-pair figure {
-      background: var(--ef-white);
-    }
-
-    .ef a.ef-zoom {
-      display: block;
-      text-decoration: none;
-    }
-
-    .ef-credit {
-      display: flex;
-      align-items: center;
-      font-size: clamp(24px, 2.6vw, 34px);
-      line-height: 1.1;
-    }
-
-    .ef-credit p {
-      margin: 0;
-    }
-
-    .ef-contents-pic {
-      background: var(--ef-black);
-    }
-
-    /* tablet */
-    @media (max-width: 1000px) {
-      .ef-push {
-        grid-template-columns: 1fr 1fr;
-      }
-
-      .ef-push figure:last-child {
-        grid-column: 1 / -1;
-      }
-
-      .ef-facts {
-        grid-template-columns: 1fr 1fr;
-      }
-
-      .ef-win {
-        grid-template-columns: 1fr 1fr;
-      }
-
-      .ef-win .ef-cell:last-child {
-        grid-column: 1 / -1;
-      }
-    }
-
-    /* single column below this */
-    @media (max-width: 800px) {
-
-      .ef-hero,
-      .ef-two,
-      .ef-two.ef-two-even,
-      .ef-two.ef-two-pic-first,
-      .ef-win,
-      .ef-pair {
-        grid-template-columns: 1fr;
-      }
-
-      .ef-hero-side {
-        grid-template-rows: auto auto;
-      }
-    }
-
-    @media (max-width: 600px) {
-      .ef-push {
-        grid-template-columns: 1fr;
-      }
-
-      .ef-facts .ef-cell {
-        min-height: 110px;
-        padding: 14px;
-        font-size: 22px;
-      }
-
-      .ef-lede {
-        font-size: 18px;
-      }
-
-      .ef-stats {
-        font-size: 20px;
-      }
-
-      .ef-stats span {
-        display: block;
-      }
-
-      .ef-stats .ef-sep {
-        display: none;
-      }
-
-      .ef-cell.ef-hero-pic img {
-        max-width: 420px;
-        margin: 0 auto;
+      .video-compact {
+        max-width: 100%;
       }
     }
   </style>
@@ -658,275 +115,128 @@
     </div>
   </div>
 
-  <main class="ef">
+  <section class="game-hero">
+    <div class="container">
+      <div class="game-hero-inner">
 
-    <!-- Header cells: logo, and the stats in white on blue -->
-    <div class="ef-wrap">
-      <div class="ef-frame ef-top">
-        <div class="ef-cell ef-header">
-          <img src="../images/eject_four_logo_horizontal.png" width="1000" height="103" alt="Eject Four logo">
-        </div>
-        <div class="ef-cell ef-blue ef-stats">
-          <p><span>2 players</span><span class="ef-sep" aria-hidden="true"> &nbsp;|&nbsp; </span><span>Ages 8+</span><span class="ef-sep" aria-hidden="true"> &nbsp;|&nbsp; </span><span>About 15 minutes</span></p>
-        </div>
-      </div>
-    </div>
+        <!-- Left column: logo + publisher resources -->
+        <div class="game-logo-column">
+          <div class="game-logo-box">
+            <img src="../images/eject_four_logo_main.png" alt="Eject Four logo">
+          </div>
 
-    <!-- Title: the red bar is pushed in from the left, the blue block has gone out on the right -->
-    <div class="ef-titlerow">
-      <div class="ef-title">
-        <h1><span class="ef-sr">Eject Four. </span><span class="ef-line">Push yours in.</span> <span class="ef-line">Push theirs out.</span></h1>
-      </div>
-      <div class="ef-channel" aria-hidden="true"></div>
-      <div class="ef-pushed" aria-hidden="true"></div>
-    </div>
-
-    <div class="ef-wrap">
-      <div class="ef-frame ef-body">
-
-        <!-- Hero picture, the game in two lines, and the link slots -->
-        <div class="ef-row ef-hero">
-          <div class="ef-cell ef-grey ef-flush ef-hero-pic">
-            <a href="../images/eject_four_hero.jpg" class="glightbox ef-zoom" data-gallery="eject-four-gallery"
-              data-description="Eject Four: the white board stands in its black stand, with both players' pieces beside it">
-              <img src="../images/eject_four_hero.jpg" width="1100" height="1173"
-                alt="The Eject Four board: a white diamond with 36 round holes standing in a black Y-shaped stand, with some red, blue and yellow pieces in it and each player's spare pieces on the table beside it">
+          <div class="publisher-quick-links">
+            <h4>Publisher Resources</h4>
+            <a href="../files/eject-four-rule-book.pdf" class="quick-link" target="_blank" rel="noopener">
+              <span class="quick-link-icon">📖</span>
+              <span class="quick-link-label">Rulebook</span>
+              <span class="quick-link-arrow">↓</span>
+            </a>
+            <a href="https://www.wombatgamefactory.com/eject-four-game/" class="quick-link quick-link-primary" target="_blank" rel="noopener">
+              <span class="quick-link-icon"><svg class="icon-pad" viewBox="0 1 28 19" aria-hidden="true"><path d="M8 2.5h12c2.2 0 3.8 1.2 4.6 3.2c1 2.6 2 6.6 2.2 9.3c.15 2-1 3.5-2.7 3.5c-1.3 0-2.2-.8-2.9-2l-1.3-2.3c-.4-.7-1-1.2-1.9-1.2h-8c-.9 0-1.5.5-1.9 1.2l-1.3 2.3c-.7 1.2-1.6 2-2.9 2c-1.7 0-2.85-1.5-2.7-3.5c.2-2.7 1.2-6.7 2.2-9.3C4.2 3.7 5.8 2.5 8 2.5zM7.55 5.3h1.5v1.25h1.25v1.5H9.05v1.25h-1.5V8.05H6.3v-1.5h1.25zM18.85 5.55a0.85 0.85 0 1 0 1.7 0a0.85 0.85 0 1 0 -1.7 0zM18.85 9.05a0.85 0.85 0 1 0 1.7 0a0.85 0.85 0 1 0 -1.7 0zM17.1 7.3a0.85 0.85 0 1 0 1.7 0a0.85 0.85 0 1 0 -1.7 0zM20.6 7.3a0.85 0.85 0 1 0 1.7 0a0.85 0.85 0 1 0 -1.7 0zM9.95 10.4a1.25 1.25 0 1 0 2.5 0a1.25 1.25 0 1 0 -2.5 0zM15.55 10.4a1.25 1.25 0 1 0 2.5 0a1.25 1.25 0 1 0 -2.5 0z" /></svg></span>
+              <span class="quick-link-label">Play Online in Your Browser</span>
+              <span class="quick-link-arrow">→</span>
+            </a>
+            <a href="#signup" class="quick-link">
+              <span class="quick-link-icon">🔔</span>
+              <span class="quick-link-label">Subscribe</span>
+              <span class="quick-link-arrow">↓</span>
+            </a>
+            <a href="../index.html#contact" class="quick-link">
+              <span class="quick-link-icon">✉️</span>
+              <span class="quick-link-label">Contact the Designer</span>
+              <span class="quick-link-arrow">→</span>
             </a>
           </div>
-          <div class="ef-hero-side">
-            <div class="ef-cell ef-lede">
-              <p>Eject Four is a two-player game where you push your pieces in from your side of a standing board,
-                eject your opponent's pieces out of their side, and win with four in a row.</p>
-              <p>On your turn, place a Blank next to any piece, or eject one of theirs.</p>
-              <div class="ef-links">
-                <a class="ef-btn" href="../files/eject-four-rule-book.pdf" target="_blank" rel="noopener">
-                  <span>Rule book (PDF)</span>
-                  <span class="ef-btn-arrow" aria-hidden="true">↓</span>
-                </a>
-                <a class="ef-btn ef-btn-play" href="https://www.wombatgamefactory.com/eject-four-game/"
-                  target="_blank" rel="noopener">
-                  <svg viewBox="0 1 28 19" aria-hidden="true"><path d="M8 2.5h12c2.2 0 3.8 1.2 4.6 3.2c1 2.6 2 6.6 2.2 9.3c.15 2-1 3.5-2.7 3.5c-1.3 0-2.2-.8-2.9-2l-1.3-2.3c-.4-.7-1-1.2-1.9-1.2h-8c-.9 0-1.5.5-1.9 1.2l-1.3 2.3c-.7 1.2-1.6 2-2.9 2c-1.7 0-2.85-1.5-2.7-3.5c.2-2.7 1.2-6.7 2.2-9.3C4.2 3.7 5.8 2.5 8 2.5zM7.55 5.3h1.5v1.25h1.25v1.5H9.05v1.25h-1.5V8.05H6.3v-1.5h1.25zM18.85 5.55a0.85 0.85 0 1 0 1.7 0a0.85 0.85 0 1 0 -1.7 0zM18.85 9.05a0.85 0.85 0 1 0 1.7 0a0.85 0.85 0 1 0 -1.7 0zM17.1 7.3a0.85 0.85 0 1 0 1.7 0a0.85 0.85 0 1 0 -1.7 0zM20.6 7.3a0.85 0.85 0 1 0 1.7 0a0.85 0.85 0 1 0 -1.7 0zM9.95 10.4a1.25 1.25 0 1 0 2.5 0a1.25 1.25 0 1 0 -2.5 0zM15.55 10.4a1.25 1.25 0 1 0 2.5 0a1.25 1.25 0 1 0 -2.5 0z" /></svg>
-                  <span>Play in your browser</span>
-                  <span class="ef-btn-arrow" aria-hidden="true">→</span>
-                </a>
-              </div>
+        </div>
+
+        <!-- Right column: game info -->
+        <div class="game-info">
+          <div class="game-info-header">
+            <h1 class="game-page-title">Eject Four</h1>
+            <span class="badge badge-pitching">Pitching</span>
+          </div>
+          <p class="game-tagline">Four in a row, with pushing!</p>
+
+          <div class="game-stats-bar">
+            <div class="game-stat">
+              <span class="game-stat-label">Players</span>
+              <span class="game-stat-value">2</span>
             </div>
-            <div class="ef-cell ef-yellow">
-              <p class="ef-yellow-text">Count the bars. More bars eject fewer bars.</p>
+            <div class="game-stat">
+              <span class="game-stat-label">Play Time</span>
+              <span class="game-stat-value">15 Min</span>
+            </div>
+            <div class="game-stat">
+              <span class="game-stat-label">Age</span>
+              <span class="game-stat-value">8+</span>
+            </div>
+            <div class="game-stat">
+              <span class="game-stat-label">Weight</span>
+              <span class="game-stat-value">1.5 / 5</span>
+            </div>
+            <div class="game-stat">
+              <span class="game-stat-label">Status</span>
+              <span class="game-stat-value">Seeking Publisher</span>
             </div>
           </div>
-        </div>
 
-        <!-- Four reds in a row -->
-        <div class="ef-row ef-facts">
-          <div class="ef-cell ef-red">One push, two jobs.</div>
-          <div class="ef-cell ef-red">Count the bars.</div>
-          <div class="ef-cell ef-red">Four in a row wins.</div>
-          <div class="ef-cell ef-red">13 pieces each.</div>
-        </div>
+          <!-- ── Photos (above description) ── -->
+          <div class="photos-grid-compact">
+            <div class="photo-cell">
+              <a href="../images/eject_four_game_01_v4.jpg" class="glightbox" data-gallery="eject-four-gallery" data-description="One push: yours goes in, theirs comes out">
+                <img src="../images/eject_four_game_01_v4.jpg" alt="The board seen from its edge: a red piece going in on the left pushes a blue piece out on the right">
+              </a>
+            </div>
+            <div class="photo-cell">
+              <a href="../images/eject_four_game_02_v4.jpg" class="glightbox" data-gallery="eject-four-gallery" data-description="The board stands up between the two players">
+                <img src="../images/eject_four_game_02_v4.jpg" alt="The whole game: a white board standing in its black stand, with red and blue pieces in it and on the table">
+              </a>
+            </div>
+            <div class="photo-cell">
+              <a href="../images/eject_four_game_03_v4.jpg" class="glightbox" data-gallery="eject-four-gallery" data-description="What it looks like when it happens to you">
+                <img src="../images/eject_four_game_03_v4.jpg" alt="A blue piece coming out of the board towards the viewer">
+              </a>
+            </div>
+            <div class="photo-cell">
+              <a href="../images/eject_four_game_04_v4.jpg" class="glightbox" data-gallery="eject-four-gallery" data-description="Eight plain pieces, four that can push and one Cross each">
+                <img src="../images/eject_four_game_04_v4.jpg" alt="The red team and the blue team lined up on either side of the stand">
+              </a>
+            </div>
+            <div class="photo-cell">
+              <a href="../images/eject_four_game_05_v4.jpg" class="glightbox" data-gallery="eject-four-gallery" data-description="Nothing can push out a Cross">
+                <img src="../images/eject_four_game_05_v4.jpg" alt="A yellow Cross in the board, surrounded by red and blue pieces">
+              </a>
+            </div>
+            <div class="photo-cell">
+              <a href="../images/eject_four_game_06_v4.jpg" class="glightbox" data-gallery="eject-four-gallery" data-description="Four in a row wins">
+                <img src="../images/eject_four_game_06_v4.jpg" alt="Four red pieces in a row on the board, just ahead of three blue ones">
+              </a>
+            </div>
+          </div>
 
-        <!-- Both sides of the board -->
-        <div class="ef-row ef-two" id="both-sides">
-          <div class="ef-cell">
-            <h2>Two sides, one board</h2>
-            <p>Sit face to face, with the board standing between you.</p>
-            <p>On your own side your pieces stand out as handles. On their side, only a flat end shows.</p>
-            <p>Red sees the left picture. Blue, sitting opposite, sees the right one: the same position, mirrored.
-            </p>
-          </div>
-          <div class="ef-cell ef-grey ef-flush">
-            <a href="../images/eject_four_both_sides.jpg" class="glightbox ef-zoom" data-gallery="eject-four-gallery"
-              data-description="Red's view on the left, blue's view on the right: one position seen from both sides of the board">
-              <img src="../images/eject_four_both_sides.jpg" width="1400" height="933"
-                alt="The same Eject Four position seen from both sides. On the left, red's view: red handles stand out and blue pieces show flat ends. On the right, blue's view of the same position, mirrored, with blue handles standing out.">
-            </a>
-          </div>
-        </div>
+          <!-- ── Description (below images) ── -->
+          <p class="game-description-full">
+            Everybody knows four in a row. In this one, you can push your opponent's pieces out. The board stands up between
+            you, so your piece goes in on your side and theirs comes out on theirs, just when they thought they had you.
+          </p>
+          <p class="game-description-full">
+            It feels brilliant, right up until they do it back. The same push that breaks their row can build yours, so the
+            whole game can flip in a single turn.
+          </p>
+          <p class="game-description-full">
+            You can't just push everything, though. You each have eight plain pieces, four that can push, and one Cross that
+            nothing can push out. Do you use them now, or save them for when you're really in trouble?
+          </p>
+          <p class="game-description-full">
+            It takes five minutes to teach and about 15 to play, so there's always time for revenge.
+          </p>
 
-        <!-- The one push -->
-        <div class="ef-row" id="push">
-          <div class="ef-cell">
-            <h2>The one push</h2>
-            <p>Eject is one push. Your piece goes in from your side, and theirs comes out on their side. It goes back
-              to its owner. Here a red Bar ejects a blue Blank, seen from the side.</p>
-          </div>
-        </div>
-        <div class="ef-row ef-push">
-          <figure>
-            <a href="../images/eject_four_push_1.webp" class="glightbox ef-zoom" data-gallery="eject-four-push"
-              data-description="1 of 5. The Bar waits outside red's side.">
-              <img src="../images/eject_four_push_1.webp" width="774" height="504"
-                alt="Side view, frame 1 of 5: a red Bar waits outside red's side of the board, with an arrow pointing at the blue Blank that sits in the hole.">
-            </a>
-            <figcaption><strong>1 of 5</strong>The Bar waits outside red's side.</figcaption>
-          </figure>
-          <figure>
-            <a href="../images/eject_four_push_2.webp" class="glightbox ef-zoom" data-gallery="eject-four-push"
-              data-description="2 of 5. Touching: the Bar meets the Blank.">
-              <img src="../images/eject_four_push_2.webp" width="774" height="504"
-                alt="Side view, frame 2 of 5: the red Bar's plug touches the end of the blue Blank's plug at the board's face.">
-            </a>
-            <figcaption><strong>2 of 5</strong>Touching: the Bar meets the Blank.</figcaption>
-          </figure>
-          <figure>
-            <a href="../images/eject_four_push_3.webp" class="glightbox ef-zoom" data-gallery="eject-four-push"
-              data-description="3 of 5. Half-way: both plugs inside the board.">
-              <img src="../images/eject_four_push_3.webp" width="774" height="504"
-                alt="Side view, frame 3 of 5: both plugs are half-way through the board, still touching end to end.">
-            </a>
-            <figcaption><strong>3 of 5</strong>Half-way: both plugs are inside the board.</figcaption>
-          </figure>
-          <figure>
-            <a href="../images/eject_four_push_4.webp" class="glightbox ef-zoom" data-gallery="eject-four-push"
-              data-description="4 of 5. Nearly out: the Blank is still held by the hole.">
-              <img src="../images/eject_four_push_4.webp" width="774" height="504"
-                alt="Side view, frame 4 of 5: the Bar is nearly seated and the Blank's plug is only just still in the hole on blue's side.">
-            </a>
-            <figcaption><strong>4 of 5</strong>Nearly out: the hole still holds the Blank.</figcaption>
-          </figure>
-          <figure>
-            <a href="../images/eject_four_push_5.webp" class="glightbox ef-zoom" data-gallery="eject-four-push"
-              data-description="5 of 5. Done: the Blank goes back to blue.">
-              <img src="../images/eject_four_push_5.webp" width="774" height="504"
-                alt="Side view, frame 5 of 5: the red Bar is seated in the hole and the blue Blank is out, lying on the table on blue's side.">
-            </a>
-            <figcaption><strong>5 of 5</strong>Done: the Blank goes back to blue.</figcaption>
-          </figure>
-        </div>
-        <div class="ef-row">
-          <div class="ef-cell ef-note">
-            <p>Seen from the side. The white bars are the board, red's side is on the left and blue's side is on the
-              right.</p>
-          </div>
-        </div>
-        <div class="ef-row ef-pair">
-          <figure>
-            <a href="../images/eject_four_push_render_4.jpg" class="glightbox ef-zoom" data-gallery="eject-four-render"
-              data-description="Nearly out: the Blank is still held by the hole.">
-              <img src="../images/eject_four_push_render_4.jpg" width="1000" height="625"
-                alt="Cut-through render: a red Bar pushed most of the way into the board, with the end of the blue Blank's plug still in the hole on the far side.">
-            </a>
-            <figcaption><strong>Nearly out</strong>The Blank's plug is still in the hole.</figcaption>
-          </figure>
-          <figure>
-            <a href="../images/eject_four_push_render_5.jpg" class="glightbox ef-zoom" data-gallery="eject-four-render"
-              data-description="Done: the Bar is in, the Blank is out and back with blue.">
-              <img src="../images/eject_four_push_render_5.jpg" width="1000" height="625"
-                alt="Cut-through render: the red Bar is seated in the board and the hole on blue's side is empty.">
-            </a>
-            <figcaption><strong>Done</strong>The Bar is in. The Blank is out, back with blue.</figcaption>
-          </figure>
-        </div>
-
-        <!-- The pieces and what ejects what -->
-        <div class="ef-row ef-two ef-two-pic-first" id="pieces">
-          <div class="ef-cell ef-flush">
-            <a href="../images/eject_four_pieces.webp" class="glightbox ef-zoom" data-gallery="eject-four-gallery"
-              data-description="Blank, Bar and Cross: what the owner sees, what the opponent sees, and from the side">
-              <img src="../images/eject_four_pieces.webp" width="1200" height="814"
-                alt="The three kinds of piece. A Blank has no bar and comes 8 red and 8 blue. A Bar has one black bar and comes 4 red and 4 blue. A Cross is yellow with two crossed bars and there is 1 for each player. Each is shown from its owner's side (handle), from the opponent's side (flat end) and from the side.">
-            </a>
-          </div>
-          <div class="ef-cell">
-            <h2>Three pieces</h2>
-            <ul class="ef-list">
-              <li><strong>Blank.</strong> Place it next to any piece. A Blank ejects nothing.</li>
-              <li><strong>Bar.</strong> A Bar can eject a Blank. A Bar comes in only by ejecting.</li>
-              <li><strong>Cross.</strong> A Cross can eject a Blank or a Bar. A Cross comes in only by ejecting.</li>
-            </ul>
-            <p class="ef-note">Each player has 8 Blanks, 4 Bars and 1 Cross: 13 pieces. Bars may point any way.</p>
-          </div>
-        </div>
-
-        <div class="ef-row ef-two ef-two-even">
-          <div class="ef-cell">
-            <h2>What ejects what</h2>
-            <p>The piece with more bars ejects the piece with fewer.</p>
-            <p>You can only eject your opponent's pieces. An ejected piece goes back to its owner.</p>
-            <p>No piece ejects a Cross.</p>
-          </div>
-          <div class="ef-cell ef-grey ef-flush">
-            <a href="../images/eject_four_ladder.webp" class="glightbox ef-zoom" data-gallery="eject-four-gallery"
-              data-description="What ejects what. No piece ejects a Cross.">
-              <img src="../images/eject_four_ladder.webp" width="1260" height="912"
-                alt="A table of what ejects what. Your Cross ejects their Bar or Blank. Your Bar ejects their Blank. Your Blank ejects nothing. No piece ejects a Cross.">
-            </a>
-          </div>
-        </div>
-
-        <!-- How to win -->
-        <div class="ef-row" id="win">
-          <div class="ef-cell">
-            <h2>How to win</h2>
-            <p>The game ends the moment one of these happens.</p>
-          </div>
-        </div>
-        <div class="ef-row ef-win">
-          <figure class="ef-cell ef-grey ef-flush ef-fig">
-            <a href="../images/eject_four_win_four_v2.webp" class="glightbox ef-zoom" data-gallery="eject-four-win"
-              data-description="Four of red's pieces in a row, Blanks and Bars mixed">
-              <img src="../images/eject_four_win_four_v2.webp" width="880" height="888"
-                alt="Red's view of the board with four red pieces in a diagonal row, outlined: Blanks and Bars mixed. A yellow Cross sits nearby and is not part of the row.">
-            </a>
-            <figcaption><strong>Four in a row</strong>Red's view. Blanks and Bars, mixed.</figcaption>
-          </figure>
-          <figure class="ef-cell ef-grey ef-flush ef-fig">
-            <a href="../images/eject_four_win_thirteen_v2.webp" class="glightbox ef-zoom" data-gallery="eject-four-win"
-              data-description="All 13 of red's pieces on the board, Cross and all">
-              <img src="../images/eject_four_win_thirteen_v2.webp" width="880" height="888"
-                alt="Red's view of the board with all 13 red pieces on it: 8 Blanks, 4 Bars and a yellow Cross whose handle stands out on red's side.">
-            </a>
-            <figcaption><strong>All 13</strong>Red's view. Cross and all.</figcaption>
-          </figure>
-          <div class="ef-cell">
-            <h3>Four in a row</h3>
-            <p>Make four in a row with your Blanks and Bars: a straight line of neighbouring holes, in any direction.
-            </p>
-            <p>A Cross does not count in a row of four.</p>
-            <h3 class="ef-gap">Or all 13</h3>
-            <p>Or get all 13 of your pieces on the board, Cross and all.</p>
-            <p>A Cross does not count in a row, but it does count as one of your 13.</p>
-            <h3 class="ef-gap">No move, no game</h3>
-            <p>If you have no legal move on your turn, you lose.</p>
-          </div>
-        </div>
-
-        <!-- Contents -->
-        <div class="ef-row ef-two" id="contents">
-          <div class="ef-cell">
-            <h2>In the box</h2>
-            <p>1 grid, 1 stand, 2 feet, 16 Blanks (8 red, 8 blue), 8 Bars (4 red, 4 blue), 2 Crosses, rules.</p>
-            <p>2 players. Ages 8+. About 15 minutes.</p>
-          </div>
-          <div class="ef-cell ef-contents-pic ef-flush">
-            <a href="../images/eject_four_contents.webp" class="glightbox ef-zoom" data-gallery="eject-four-gallery"
-              data-description="26 pieces: 16 Blanks, 8 Bars and 2 Crosses, with the grid, stand and feet">
-              <img src="../images/eject_four_contents.webp" width="1332" height="888"
-                alt="The contents: 1 white grid with 36 holes, 1 black Y stand, 2 black feet, 16 Blanks (8 red, 8 blue), 8 Bars (4 red, 4 blue) and 2 yellow Crosses. 26 pieces in all.">
-            </a>
-          </div>
-        </div>
-
-        <!-- Notes and the credit in blue -->
-        <div class="ef-row ef-two ef-two-even">
-          <div class="ef-cell ef-note">
-            <p><strong>Rule book:</strong> <a href="../files/eject-four-rule-book.pdf" target="_blank"
-                rel="noopener">download the PDF</a>.<br>
-              <strong>Play:</strong> <a href="https://www.wombatgamefactory.com/eject-four-game/" target="_blank"
-                rel="noopener">in your browser</a>.<br>
-              <strong>Publishers:</strong> email <a href="mailto:info@wombatgamefactory.com">info@wombatgamefactory.com</a> to see the game.
-            </p>
-            <p>Wombat Game Factory, London, UK.</p>
-          </div>
-          <div class="ef-cell ef-blue ef-credit">
-            <p>A game by Dean Morris</p>
-          </div>
         </div>
 
       </div>
     </div>
-
-  </main>
+  </section>
 
   <!-- ── Playtest Signup ── -->
   <section id="signup" class="signup-section">
