@@ -1,22 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Superfan Convention - Fan Convention Board Game by Dean Morris</title>
-  <meta name="description" content="Superfan Convention is a Euro-style board game for 2-5 players by Dean Morris. Race across a fan convention to meet celebrities and collect selfies.">
+  <title>Superfans - Fan Convention Board Game by Dean Morris</title>
+  <meta name="description" content="Superfans is a board game for 2-5 players by Dean Morris. Queue for celebrity selfies at a fan convention, until a rival buys a hat and walks straight past you.">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Superfan Convention - Fan Convention Board Game by Dean Morris">
-  <meta property="og:description" content="A strategy board game for 2–5 players. Currently seeking a publishing partner.">
-  <meta property="og:image" content="https://www.wombatgamefactory.com/images/superfans_logo_graph.jpg">
+  <meta property="og:title" content="Superfans - Fan Convention Board Game by Dean Morris">
+  <meta property="og:description" content="You’re first in the queue. Then a rival buys a hat. A fan convention board game for 2–5 players that you can play in your browser. Currently in development.">
+  <meta property="og:image" content="https://www.wombatgamefactory.com/images/superfans_logo_graph_v2.jpg">
   <meta property="og:url" content="https://www.wombatgamefactory.com/games/superfan-convention.html">
   <meta property="og:type" content="website">
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Superfan Convention - Fan Convention Board Game by Dean Morris">
-  <meta name="twitter:description" content="A strategy board game for 2–5 players. Currently seeking a publishing partner.">
-  <meta name="twitter:image" content="https://www.wombatgamefactory.com/images/superfans_logo_graph.jpg">
+  <meta name="twitter:title" content="Superfans - Fan Convention Board Game by Dean Morris">
+  <meta name="twitter:description" content="You’re first in the queue. Then a rival buys a hat. A fan convention board game for 2–5 players that you can play in your browser. Currently in development.">
+  <meta name="twitter:image" content="https://www.wombatgamefactory.com/images/superfans_logo_graph_v2.jpg">
 
   <!-- Favicon -->
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
@@ -26,18 +27,23 @@
 
   <link rel="stylesheet" href="../css/style.css">
 
+  <!-- GLightbox -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
   <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
 
-  <script id="cookieyes" type="text/javascript" src="https://cdn-cookieyes.com/client_data/b4b72588ac323168ef2bca929b5e5cd9/script.js"></script> 
+  <!-- Start cookieyes banner -->
+  <script id="cookieyes" type="text/javascript"
+    src="https://cdn-cookieyes.com/client_data/b4b72588ac323168ef2bca929b5e5cd9/script.js"></script>
+  <!-- End cookieyes banner -->
+  <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-FNNQF917JJ"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
+    function gtag() { dataLayer.push(arguments); }
     gtag('js', new Date());
     gtag('config', 'G-FNNQF917JJ');
   </script>
-  <script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"246df0746358adafd3745b08e93dc646"})});</script>
+  <script>function loadScript(a) { var b = document.getElementsByTagName("head")[0], c = document.createElement("script"); c.type = "text/javascript", c.src = "https://tracker.metricool.com/resources/be.js", c.onreadystatechange = a, c.onload = a, b.appendChild(c) } loadScript(function () { beTracker.t({ hash: "246df0746358adafd3745b08e93dc646" }) });</script>
 
   <style>
     .photos-grid-compact {
@@ -46,13 +52,16 @@
       gap: 0.5rem;
       margin-bottom: 1.5rem;
     }
+
     .photos-grid-compact .photo-cell {
       aspect-ratio: 4/3;
     }
+
     .video-compact {
-      max-width: 460px;
+      max-width: 100%;
       margin: 0 0 1.5rem 0;
     }
+
     .video-compact .video-container {
       position: relative;
       padding-bottom: 56.25%;
@@ -61,17 +70,27 @@
       background: var(--bg-card);
       border: 1px solid var(--border);
     }
+
     .video-compact .video-container iframe {
       position: absolute;
-      top: 0; left: 0;
-      width: 100%; height: 100%;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
     }
+
     @media (max-width: 768px) {
-      .photos-grid-compact { grid-template-columns: repeat(2, 1fr); }
-      .video-compact { max-width: 100%; }
+      .photos-grid-compact {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .video-compact {
+        max-width: 100%;
+      }
     }
   </style>
 </head>
+
 <body>
 
   <nav class="site-nav">
@@ -94,7 +113,7 @@
         <span class="breadcrumb-sep">›</span>
         <a href="../index.html#games">Games</a>
         <span class="breadcrumb-sep">›</span>
-        <span class="breadcrumb-current">Superfan Convention</span>
+        <span class="breadcrumb-current">Superfans</span>
       </div>
     </div>
   </div>
@@ -103,28 +122,29 @@
     <div class="container">
       <div class="game-hero-inner">
 
+        <!-- Left column: logo + publisher resources -->
         <div class="game-logo-column">
           <div class="game-logo-box">
-            <img src="../images/superfans_logo_main.jpg" alt="Superfan Convention logo">
+            <img src="../images/superfans_logo_main_v2.jpg" alt="Superfans logo">
           </div>
 
           <div class="publisher-quick-links">
             <h4>Publisher Resources</h4>
-            <a href="../files/superfans_sellsheet.pdf" class="quick-link" target="_blank" rel="noopener">
-              <span class="quick-link-icon">📄</span>
-              <span class="quick-link-label">Sell Sheet</span>
-              <span class="quick-link-arrow">↓</span>
-            </a>            
-            <a href="../files/superfans_rulebook.pdf" class="quick-link" target="_blank" rel="noopener">
-              <span class="quick-link-icon">📖</span>
-              <span class="quick-link-label">Rulebook</span>
-              <span class="quick-link-arrow">↓</span>
-            </a>
-            <a href="https://wombatgamefactory.github.io/superfans-game/" class="quick-link quick-link-primary"
+            <a href="https://www.wombatgamefactory.com/superfans-game/" class="quick-link quick-link-primary"
               target="_blank" rel="noopener">
               <span class="quick-link-icon"><svg class="icon-pad" viewBox="0 1 28 19" aria-hidden="true"><path d="M8 2.5h12c2.2 0 3.8 1.2 4.6 3.2c1 2.6 2 6.6 2.2 9.3c.15 2-1 3.5-2.7 3.5c-1.3 0-2.2-.8-2.9-2l-1.3-2.3c-.4-.7-1-1.2-1.9-1.2h-8c-.9 0-1.5.5-1.9 1.2l-1.3 2.3c-.7 1.2-1.6 2-2.9 2c-1.7 0-2.85-1.5-2.7-3.5c.2-2.7 1.2-6.7 2.2-9.3C4.2 3.7 5.8 2.5 8 2.5zM7.55 5.3h1.5v1.25h1.25v1.5H9.05v1.25h-1.5V8.05H6.3v-1.5h1.25zM18.85 5.55a0.85 0.85 0 1 0 1.7 0a0.85 0.85 0 1 0 -1.7 0zM18.85 9.05a0.85 0.85 0 1 0 1.7 0a0.85 0.85 0 1 0 -1.7 0zM17.1 7.3a0.85 0.85 0 1 0 1.7 0a0.85 0.85 0 1 0 -1.7 0zM20.6 7.3a0.85 0.85 0 1 0 1.7 0a0.85 0.85 0 1 0 -1.7 0zM9.95 10.4a1.25 1.25 0 1 0 2.5 0a1.25 1.25 0 1 0 -2.5 0zM15.55 10.4a1.25 1.25 0 1 0 2.5 0a1.25 1.25 0 1 0 -2.5 0z" /></svg></span>
               <span class="quick-link-label">Play Online in Your Browser</span>
               <span class="quick-link-arrow">→</span>
+            </a>
+            <a href="../files/superfans_sellsheet.pdf" class="quick-link" target="_blank" rel="noopener">
+              <span class="quick-link-icon">📄</span>
+              <span class="quick-link-label">Sell Sheet</span>
+              <span class="quick-link-arrow">↓</span>
+            </a>
+            <a href="../files/superfans_rulebook.pdf" class="quick-link" target="_blank" rel="noopener">
+              <span class="quick-link-icon">📖</span>
+              <span class="quick-link-label">Rulebook</span>
+              <span class="quick-link-arrow">↓</span>
             </a>
             <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3838466019" class="quick-link"
               target="_blank" rel="noopener">
@@ -145,11 +165,13 @@
           </div>
         </div>
 
+        <!-- Right column: game info -->
         <div class="game-info">
           <div class="game-info-header">
-            <h1 class="game-page-title">Superfan Convention</h1>
+            <h1 class="game-page-title">Superfans</h1>
+            <span class="badge badge-development">In Development</span>
           </div>
-          <p class="game-tagline">Race across a chaotic convention floor, fuelled by coffee and obsession, to out-fan your rivals and claim the celebrity selfies that matter most.</p>
+          <p class="game-tagline">Join the queue. Or get a hat.</p>
 
           <div class="game-stats-bar">
             <div class="game-stat">
@@ -177,68 +199,86 @@
           <!-- ── Photos (above description) ── -->
           <div class="photos-grid-compact">
             <div class="photo-cell">
-              <a href="../images/superfans_game_1.jpg" class="glightbox" data-gallery="superfan-gallery" data-description="Superfan Convention prototype in play">
-                <img src="../images/superfans_game_1.jpg" alt="Superfan Convention prototype">
+              <a href="../images/superfans_game_01_v2.jpg" class="glightbox" data-gallery="superfans-gallery"
+                data-description="The star of the first hour is Tom Cake, and his card shows everyone his route. At the end of the hour he’ll walk from the top right corner down to the Food Trucks. So you spend 1 coffee and send a fan there now, to wait for him.">
+                <img src="../images/superfans_game_01_v2.jpg" alt="A board of convention halls with Tom Cake’s figure in the top right hall. An arrow runs down through the hall below to the Food Trucks, where one blue fan is waiting. The same route is on his card. Labels read He starts here, He’ll finish here, You, waiting and His route.">
               </a>
             </div>
             <div class="photo-cell">
-              <a href="../images/superfans_game_2.jpg" class="glightbox" data-gallery="superfan-gallery" data-description="Superfan Convention prototype in play">
-                <img src="../images/superfans_game_2.jpg" alt="Superfan Convention prototype">
+              <a href="../images/superfans_game_02_v2.jpg" class="glightbox" data-gallery="superfans-gallery"
+                data-description="Your rivals can read his card too. Fans queue in the order they arrive, so the latest one stands at the back. You were here first, so you’re at the front.">
+                <img src="../images/superfans_game_02_v2.jpg" alt="Four fans in a queue at the Food Trucks: blue at the front by a gold star, then yellow, green and red. Labels read Front of the queue, You: first here, and Last to arrive for the red fan.">
               </a>
             </div>
             <div class="photo-cell">
-              <a href="../images/superfans_game_3.jpg" class="glightbox" data-gallery="superfan-gallery" data-description="Superfan Convention prototype in play">
-                <img src="../images/superfans_game_3.jpg"" alt="Superfan Convention prototype">
+              <a href="../images/superfans_game_03_v2.jpg" class="glightbox" data-gallery="superfans-gallery"
+                data-description="The red fan is last in the queue, until her club spends 5 coffee on a hat. Now she’s a VIP, and VIPs stand ahead of everyone without a hat, however long they’ve been waiting. That includes you.">
+                <img src="../images/superfans_game_03_v2.jpg" alt="The same queue, but the red fan now wears a black hat and stands at the front. An arrow shows her jump from the back, over green, yellow and blue. Labels read 5 coffee: now a VIP, From last to first, and You, now second.">
               </a>
             </div>
             <div class="photo-cell">
-              <a href="../images/superfans_game_4.jpg"" class="glightbox" data-gallery="superfan-gallery" data-description="Superfan Convention prototype in play">
-                <img src="../images/superfans_game_4.jpg"" alt="Superfan Convention prototype">
+              <a href="../images/superfans_game_04_v2.jpg" class="glightbox" data-gallery="superfans-gallery"
+                data-description="You put a volunteer in the hall as security, for 2 coffee, then spend 5 on a hat of your own. The red fan had her hat first, so she’d normally stay ahead of you. But this is your security, so your VIP goes in front.">
+                <img src="../images/superfans_game_04_v2.jpg" alt="Blue and red fans, both in black hats, at the head of the queue, with blue in front and yellow and green behind. A blue T-shirt piece stands in the hall. Labels read Your security, You, first again, and Had a hat first for the red fan.">
               </a>
             </div>
             <div class="photo-cell">
-              <a href="../images/superfans_game_5.jpg"" class="glightbox" data-gallery="superfan-gallery" data-description="Superfan Convention prototype in play">
-                <img src="../images/superfans_game_5.jpg".jpg" alt="Superfan Convention prototype">
+              <a href="../images/superfans_game_05_v2.jpg" class="glightbox" data-gallery="superfans-gallery"
+                data-description="The hour ends and Tom Cake sets off, through the Vendor Hall. None of your fans are here, but earlier you spent 2 coffee to put a photographer in this hall, and that gets you a selfie. The fan at the front of the queue gets one for yellow.">
+                <img src="../images/superfans_game_05_v2.jpg" alt="Tom Cake’s figure in the Vendor Hall, with yellow and green fans queueing and a blue T-shirt piece in front of him. Two orange selfie tokens lie by the queue, one beside the T-shirt and one beside the yellow fan. Labels read Your photographer, A selfie for you, and Front of the queue: a selfie too.">
               </a>
             </div>
             <div class="photo-cell">
-              <a href="../images/superfans_game_6.jpg".jpg" class="glightbox" data-gallery="superfan-gallery" data-description="Superfan Convention prototype in play">
-                <img src="../images/superfans_game_6.jpg".jpg" alt="Superfan Convention prototype">
+              <a href="../images/superfans_game_06_v2.jpg" class="glightbox" data-gallery="superfans-gallery"
+                data-description="Tom Cake reaches the Food Trucks. You’re at the front, so you get another selfie and 20 points. Second place gets 9, then 6, then 4. Every star’s card shows how they pay, and not all of them care who’s first.">
+                <img src="../images/superfans_game_06_v2.jpg" alt="Tom Cake’s figure at the Food Trucks, facing four fans: blue in a hat marked plus 20, red in a hat plus 9, yellow plus 6 and green plus 4. An orange selfie token lies by the blue fan. Labels read And a selfie, and, on his card, Points in queue order.">
               </a>
             </div>
           </div>
 
+          <!-- Video goes here, below the photos -->
+
           <!-- ── Description (below images) ── -->
           <p class="game-description-full">
-            Superfan Convention is a euro-style worker queueing game for 2–5 players set at a sprawling ComicCon-style event. Players lead rival fan clubs competing to meet celebrities, collect selfies, and rack up victory points across a shared convention floor. The theme is warm, humorous, and broadly accessible - populated by parody versions of beloved franchises across six intellectual properties, with 18 distinct celebrities whose schedules, appearances, and departure times mirror the chaotic reality of a real convention weekend.
+            You got here early, so you’re at the front of the queue, and any minute now the star will walk in. Then a fan at the very back puts on a hat. Now she’s a VIP, and she walks straight past you.
           </p>
           <p class="game-description-full">
-            The central design tension comes from movement. Workers traverse the board using coffee as a fuel resource, creating a genuine spatial puzzle around positioning and efficiency. Usher volunteers stationed around the venue return coffee when passed, rewarding players who plan their routes carefully rather than spending freely. Celebrities follow predetermined routes on a visible schedule, so players must anticipate where their targets will be - not just where they are now. This creates a game of converging timelines: your workers, your rivals' workers, and a cast of celebrities all moving through the same space simultaneously.
+            Superfans is a board game set at a fan convention. You each run a fan club, and you want selfies with the stars and the points that go with them. The game lasts five rounds, called hours, and six stars visit. <strong>Everyone can see from the start where each star will go, and when.</strong> So you all want to be in the same hall, and what counts is who’s at the front when the star gets there.
           </p>
           <p class="game-description-full">
-            Scoring is deliberately multi-pathed. Swag cards offer colour-coded tactical advantages, while Achievement cards open up asymmetric scoring strategies that reward different play styles - completionists, opportunists, and specialists alike. No two sessions play the same way, and the variable celebrity lineup and achievement spread ensure strong replayability. The design is positioned at medium weight: approachable enough for hobbyist tables, deep enough to reward repeated play.
+            Coffee pays for nearly everything, and you get more of it every hour. On your turn you do one thing, such as moving a fan, bringing in a new one or buying a hat. Fans queue in the order they arrive, and every fan starts as a N00b. <strong>A hat makes a fan a VIP, ahead of every N00b in the queue. Stand a VIP on a box and they’re AAA, access all areas, ahead of every VIP.</strong> You have three hats and one box for the whole game, and once a fan has one, it’s theirs for good.
           </p>
           <p class="game-description-full">
-            For publishers, Superfan Convention sits at the intersection of two proven audiences - the euro efficiency-puzzle crowd and the pop-culture-enthusiast market - in the same space as Viticulture and Dinosaur Island. The theme is instantly legible to anyone who has ever waited in a signing queue, and the visual identity (a plasticine, Aardman-influenced aesthetic) gives it strong shelf presence and a tone that stands apart from the genre's more serious entries. It's a game that looks like a party and plays like a puzzle.
+            You have volunteers too, in T-shirts, and their job depends on where you put them. Security lets your fans stand ahead of any rival of the same rank, so your VIP goes in front of theirs. An usher stands between two halls and gives you a coffee each time one of your fans goes past. A photographer gets you a selfie when the star walks in, <strong>even if none of your fans are in the hall</strong>.
           </p>
+          <p class="game-description-full">
+            At the end of the hour the star walks from hall to hall, and whoever’s at the front of each queue gets a selfie. In the last hall the fans in the queue score points. One star pays 20 to the fan at the front and only 9 to the next. Others pay everyone the same, or ignore the N00bs. Selfies buy swag: cards you use once, to send a fan anywhere in the convention, say, or to move a rival’s N00b out of the hall.
+          </p>
+          <p class="game-description-full">
+            Finishing early pays as well. The first player to stop for the hour gets extra coffee, and if you’ve stopped you collect coffee or points every turn until everyone else has too. It’s also your chance to score an achievement, a secret card that pays points for something like having fans in lots of halls. But the one you still hold at the end of the game counts three times. <strong>In the last hour two stars walk at once</strong>, and they could be heading for opposite sides of the convention.
+          </p>
+          <p class="game-description-full">
+            The game is for two to five players, aged twelve and up, and takes 45 to 75 minutes. There are 18 stars, and six of them turn up each time you play. There are nine fan clubs, each with its own power. It is in development, and you can play it now in your browser. The pictures are 3D renders of the prototype.
+          </p>
+
         </div>
 
       </div>
     </div>
   </section>
 
+  <!-- ── Playtest Signup ── -->
   <section id="signup" class="signup-section">
     <div class="container">
       <div class="signup-inner">
         <h3>Stay in the Loop</h3>
         <p>
-          Sign up to be notified when Superfan Convention is available for public playtesting
-          at conventions, or when it finds a publisher.
+          Sign up to be notified when Superfans is available for public playtesting at conventions, or when it finds a publisher.
         </p>
-        <form class="signup-form" 
-          action="https://wombatgamefactory.us22.list-manage.com/subscribe/post?u=bc31d542d3f5435ad5c8b24b7&id=33f5681f5c" 
-          method="post" 
-          target="_blank">
+        <form class="signup-form"
+          action="https://wombatgamefactory.us22.list-manage.com/subscribe/post?u=bc31d542d3f5435ad5c8b24b7&id=33f5681f5c"
+          method="post" target="_blank">
+          <!-- Bot trap - do not remove -->
           <div style="position:absolute; left:-5000px;" aria-hidden="true">
             <input type="text" name="b_bc31d542d3f5435ad5c8b24b7_33f5681f5c" tabindex="-1" value="">
           </div>
@@ -257,13 +297,15 @@
         <ul class="footer-links">
           <li><a href="https://instagram.com/wombatgamefactory" target="_blank" rel="noopener">Instagram</a></li>
           <li><a href="https://youtube.com/@wombatgamefactory" target="_blank" rel="noopener">YouTube</a></li>
-          <li><a href="https://boardgamegeek.com/boardgamedesigner/123443/dean-morris" target="_blank" rel="noopener">BoardGameGeek</a></li>
+          <li><a href="https://boardgamegeek.com/boardgamedesigner/123443/dean-morris" target="_blank"
+              rel="noopener">BoardGameGeek</a></li>
         </ul>
         <div class="footer-copy">© 2026 Dean Morris. All rights reserved.</div>
       </div>
     </div>
   </footer>
 
+  <!-- Initialise GLightbox -->
   <script>
     const lightbox = GLightbox({
       touchNavigation: true,
@@ -273,4 +315,5 @@
   </script>
 
 </body>
+
 </html>
