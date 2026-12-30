@@ -420,6 +420,9 @@ p { margin-bottom: 1rem; }
 .badge-signed     { color: var(--silver);        border-color: var(--silver);        background: rgba(154,171,184,0.08); }
 .badge-development{ color: var(--copper-light);  border-color: var(--copper);        background: rgba(196,114,58,0.08);  }
 .badge-pitching   { color: var(--ink);           border-color: var(--pitching);      background: var(--pitching); font-weight: 500; }
+.badge-launching  { color: var(--ink);           border-color: var(--kickstarter);   background: var(--kickstarter); font-weight: 500; }
+/* The launch date is a long label: on phones it drops below the title instead of overflowing */
+.game-card-header:has(.badge-launching), .game-info-header:has(.badge-launching) { flex-wrap: wrap; }
 
 /* Kickstarter launch date: larger and solid green, with a flashing dot and a pulsing ring.
    The text itself never blinks, so the date can always be read. */
