@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Isola Bella - Building Board Game by Dean Morris</title>
+  <meta name="description" content="A building board game for 2-4 players. Raise statues in a shared stepped garden before your rivals build across the view. Play it free in your browser.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Isola Bella - Building Board Game by Dean Morris">
+  <meta property="og:description" content="Raise your statues early, before your rivals build across the view. A building board game for 2-4 players by Dean Morris, in development.">
+  <meta property="og:image" content="https://www.wombatgamefactory.com/images/isola_bella_logo_graph.jpg">
+  <meta property="og:url" content="https://www.wombatgamefactory.com/games/isola-bella.html">
+  <meta property="og:type" content="website">
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Isola Bella - Building Board Game by Dean Morris">
+  <meta name="twitter:description" content="Raise your statues early, before your rivals build across the view. A building board game for 2-4 players by Dean Morris, in development.">
+  <meta name="twitter:image" content="https://www.wombatgamefactory.com/images/isola_bella_logo_graph.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <link rel="stylesheet" href="../css/style.css">
+
+  <!-- GLightbox -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+
+  <!-- Start cookieyes banner -->
+  <script id="cookieyes" type="text/javascript"
+    src="https://cdn-cookieyes.com/client_data/b4b72588ac323168ef2bca929b5e5cd9/script.js"></script>
+  <!-- End cookieyes banner -->
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FNNQF917JJ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-FNNQF917JJ');
+  </script>
+  <script>function loadScript(a) { var b = document.getElementsByTagName("head")[0], c = document.createElement("script"); c.type = "text/javascript", c.src = "https://tracker.metricool.com/resources/be.js", c.onreadystatechange = a, c.onload = a, b.appendChild(c) } loadScript(function () { beTracker.t({ hash: "246df0746358adafd3745b08e93dc646" }) });</script>
+
+  <style>
+    .photos-grid-compact {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .photos-grid-compact .photo-cell {
+      aspect-ratio: 4/3;
+    }
+
+    @media (max-width: 768px) {
+      .photos-grid-compact {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav class="site-nav">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="../index.html" class="nav-logo">Wombat <span>Game Factory</span></a>
+        <ul class="nav-links">
+          <li><a href="../index.html#games">Games</a></li>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="breadcrumb-bar">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="../index.html">Home</a>
+        <span class="breadcrumb-sep">›</span>
+        <a href="../in-development.html">In Development</a>
+        <span class="breadcrumb-sep">›</span>
+        <span class="breadcrumb-current">Isola Bella</span>
+      </div>
+    </div>
+  </div>
+
+  <section class="game-hero">
+    <div class="container">
+      <div class="game-hero-inner">
+
+        <!-- Left column: logo + publisher resources -->
+        <div class="game-logo-column">
+          <div class="game-logo-box">
+            <img src="../images/isola_bella_logo_main.jpg" alt="Isola Bella logo">
+          </div>
+
+          <div class="publisher-quick-links">
+            <h4>Publisher Resources</h4>
+            <a href="https://www.wombatgamefactory.com/isola-bella-game/" class="quick-link quick-link-primary" target="_blank" rel="noopener">
+              <span class="quick-link-icon"><svg class="icon-pad" viewBox="0 1 28 19" aria-hidden="true"><path d="M8 2.5h12c2.2 0 3.8 1.2 4.6 3.2c1 2.6 2 6.6 2.2 9.3c.15 2-1 3.5-2.7 3.5c-1.3 0-2.2-.8-2.9-2l-1.3-2.3c-.4-.7-1-1.2-1.9-1.2h-8c-.9 0-1.5.5-1.9 1.2l-1.3 2.3c-.7 1.2-1.6 2-2.9 2c-1.7 0-2.85-1.5-2.7-3.5c.2-2.7 1.2-6.7 2.2-9.3C4.2 3.7 5.8 2.5 8 2.5zM7.55 5.3h1.5v1.25h1.25v1.5H9.05v1.25h-1.5V8.05H6.3v-1.5h1.25zM18.85 5.55a0.85 0.85 0 1 0 1.7 0a0.85 0.85 0 1 0 -1.7 0zM18.85 9.05a0.85 0.85 0 1 0 1.7 0a0.85 0.85 0 1 0 -1.7 0zM17.1 7.3a0.85 0.85 0 1 0 1.7 0a0.85 0.85 0 1 0 -1.7 0zM20.6 7.3a0.85 0.85 0 1 0 1.7 0a0.85 0.85 0 1 0 -1.7 0zM9.95 10.4a1.25 1.25 0 1 0 2.5 0a1.25 1.25 0 1 0 -2.5 0zM15.55 10.4a1.25 1.25 0 1 0 2.5 0a1.25 1.25 0 1 0 -2.5 0z" /></svg></span>
+              <span class="quick-link-label">Play Online in Your Browser</span>
+              <span class="quick-link-arrow">→</span>
+            </a>
+            <a href="../index.html#contact" class="quick-link">
+              <span class="quick-link-icon">✉️</span>
+              <span class="quick-link-label">Contact the Designer</span>
+              <span class="quick-link-arrow">→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right column: game info -->
+        <div class="game-info">
+          <div class="game-info-header">
+            <h1 class="game-page-title">Isola Bella</h1>
+            <span class="badge badge-development">In Development</span>
+          </div>
+          <p class="game-tagline">Turn a bare rock into the grandest garden in Italy. Raise your statues early, before your rivals build across the view.</p>
+
+          <div class="game-stats-bar">
+            <div class="game-stat">
+              <span class="game-stat-label">Players</span>
+              <span class="game-stat-value">2–4</span>
+            </div>
+            <div class="game-stat">
+              <span class="game-stat-label">Play Time</span>
+              <span class="game-stat-value">90–120 Min</span>
+            </div>
+            <div class="game-stat">
+              <span class="game-stat-label">Designer</span>
+              <span class="game-stat-value">Dean Morris</span>
+            </div>
+            <div class="game-stat">
+              <span class="game-stat-label">Status</span>
+              <span class="game-stat-value">In Development</span>
+            </div>
+          </div>
+
+          <!-- ── Photos (above description) ── -->
+          <div class="photos-grid-compact">
+            <div class="photo-cell">
+              <a href="../images/isola_bella_game_01.jpg" class="glightbox" data-gallery="isola-bella-gallery"
+                data-description="Your turn. The four sides of the garden stand next to each other, each with its terraces, boat and landing stages. Play a card to one side, or Rest.">
+                <img src="../images/isola_bella_game_01.jpg" alt="The game screen for four players. Four columns show the Orangery, Aviary, Sculptors&#x27; Yard and Harbour with plinths, statues and boats, above a row of action cards.">
+              </a>
+            </div>
+            <div class="photo-cell">
+              <a href="../images/isola_bella_game_02.jpg" class="glightbox" data-gallery="isola-bella-gallery"
+                data-description="The shared garden from the Orangery side. Everyone’s plinths, statues and features stand on the same three terraces. The view on this side is 11.">
+                <img src="../images/isola_bella_game_02.jpg" alt="A three-terraced garden seen as a model, with numbered plinth spaces, coloured plinths, ivory animal statues, fountains and dovecotes.">
+              </a>
+            </div>
+            <div class="photo-cell">
+              <a href="../images/isola_bella_game_03.jpg" class="glightbox" data-gallery="isola-bella-gallery"
+                data-description="Walk round to the Sculptors’ Yard. It’s the same garden from another side, with its own view: 9.">
+                <img src="../images/isola_bella_game_03.jpg" alt="The same stepped garden turned to face the Sculptors&#x27; Yard, with statues of hounds and a stag along the lower terrace.">
+              </a>
+            </div>
+            <div class="photo-cell">
+              <a href="../images/isola_bella_game_04.jpg" class="glightbox" data-gallery="isola-bella-gallery"
+                data-description="A fête. The guests reach the Sculptors’ Yard, where the view is 10, and each statue there scores 10.">
+                <img src="../images/isola_bella_game_04.jpg" alt="The game screen during a fête. Three statues in the garden are marked plus 10, and a table beside it lists each player&#x27;s score side by side.">
+              </a>
+            </div>
+            <div class="photo-cell">
+              <a href="../images/isola_bella_game_05.jpg" class="glightbox" data-gallery="isola-bella-gallery"
+                data-description="Your workshop board. A place for a card on each of the four sides, your storehouse, your Influence and your pennants.">
+                <img src="../images/isola_bella_game_05.jpg" alt="A player board with four columns for the Orangery, Aviary, Sculptors&#x27; Yard and Harbour, an Influence track, a storehouse and a grid of pennants.">
+              </a>
+            </div>
+            <div class="photo-cell">
+              <a href="../images/isola_bella_game_06.jpg" class="glightbox" data-gallery="isola-bella-gallery"
+                data-description="Cover art: the stepped garden on its island in Lake Maggiore.">
+                <img src="../images/isola_bella_game_06.jpg" alt="The Isola Bella cover: a terraced garden with white animal statues rising from a lake at dusk, and a boat of building materials.">
+              </a>
+            </div>
+          </div>
+
+          <!-- ── Description (below images) ── -->
+          <p class="game-description-full">
+            Rival garden designers build a stepped garden for a Count, on an island in Lake Maggiore. Everyone builds on the same three terraces. <strong>You lay a plinth, then raise a statue on it</strong>. Each side of the garden has a view, and every new plinth covers some of it.
+          </p>
+          <p class="game-description-full">
+            Four times a year the Count holds a fête, and <strong>every statue scores the view still open on its side</strong>, or its owner’s favour with the Count if that is higher.
+          </p>
+          <p class="game-description-full">
+            On your turn you play a card to one side of the garden, or you Rest. Your card can gather goods, lay a plinth, raise a statue, add a garden feature or build a landing stage. <strong>Each side charges its own good</strong>, and the higher the terrace, the more you pay. A side you have played to is shut to you until you Rest.
+          </p>
+          <p class="game-description-full">
+            The goods you spend go onto boats. A full boat sails to its lake town and pays the owners of the landing stages on its route. When you Rest, you take your cards back and your guest walks round the garden, one side for each card, stopping at features on the way.
+          </p>
+          <p class="game-description-full">
+            Isola Bella is a game by Dean Morris for two to four players, taking 90 to 120 minutes. It is in development. You can play it free in your browser, against computer players or with friends round one screen, and turn the garden to see it from all four sides.
+          </p>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TODO: Isola Bella Mailchimp signup form goes here ("Stay in the Loop" section, as on the other game
+       pages), once Isola Bella has its own tag and f_id. Then add the "Subscribe" quick link (#signup) above. -->
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <a href="../index.html" class="footer-logo">Wombat <span>Game Factory</span></a>
+        <ul class="footer-links">
+          <li><a href="https://instagram.com/wombatgamefactory" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://youtube.com/@wombatgamefactory" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://boardgamegeek.com/boardgamedesigner/123443/dean-morris" target="_blank"
+              rel="noopener">BoardGameGeek</a></li>
+        </ul>
+        <div class="footer-copy">© 2026 Dean Morris. All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Initialise GLightbox -->
+  <script>
+    const lightbox = GLightbox({
+      touchNavigation: true,
+      loop: true,
+      autoplayVideos: false
+    });
+  </script>
+
+</body>
+
+</html>
